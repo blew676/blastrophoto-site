@@ -8,7 +8,7 @@ Every picture is shown with the record AstroTracker keeps of how it was made: in
 
 ## Pages
 
-- [Gallery](https://blastrophoto.com/gallery/): 155 finished pictures, 5,194 hours of integration.
+- [Gallery](https://blastrophoto.com/gallery/): 155 finished pictures, 5,212 hours of integration.
 - [Telescopes](https://blastrophoto.com/telescopes/): the telescopes behind the pictures.
 - [About](https://blastrophoto.com/about/): the person behind the pictures.
 - [AstroTracker](https://blastrophoto.com/AstroTracker/): AstroTracker keeps a complete record of every astrophotography project: integration by filter and night, sub quality, calibration, and what to shoot next.
@@ -39,6 +39,7 @@ The other purpose of this website is to promote a new tool I've developed called
 
 The pictures are not offered for training AI models (see robots.txt).
 
+- [LDN 1089](https://blastrophoto.com/ldn-1089/): LDN 1089: 27h 14m of Hα + No filter through the C11 HyperStar + ASI2600MC, 8 nights.
 - [vdB 154](https://blastrophoto.com/vdb-154/): vdB 154: 41h 59m of LRGB + Hα through the ED127 Reduced, 9 nights.
 - [Cave Nebula](https://blastrophoto.com/cave-nebula/): Cave Nebula: 72h 25m of LRGB + Hα, OIII through the EdgeHD 8 + ASI2600MM, 11 nights.
 - [Sh2-132](https://blastrophoto.com/sh2-132/): Sh2-132: 93h 00m of SHO through the Redcat51, 13 nights.
@@ -154,7 +155,6 @@ The pictures are not offered for training AI models (see robots.txt).
 - [Propeller Nebula](https://blastrophoto.com/propeller-nebula/): Propeller Nebula: 26h 10m of SHO through the ED127 + ASI2600MM, 4 nights.
 - [Lagoon Nebula](https://blastrophoto.com/lagoon-nebula/): Lagoon Nebula: 6h 24m of RGB + Hα through the ED127 + ASI2600MM, 5 nights.
 - [North America Nebula](https://blastrophoto.com/north-america-nebula/): North America Nebula: 18h 41m of SHO through the Pleiades 68 + ASI2600MM, 4 nights.
-- [LDN 1089](https://blastrophoto.com/ldn-1089/): LDN 1089: 8h 44m of One-shot colour through the C11 HyperStar + ASI2600MC, 3 nights.
 - [LDN 1251](https://blastrophoto.com/ldn-1251/): LDN 1251: 19h 39m of One-shot colour through the C11 HyperStar + ASI2600MC, 5 nights.
 - [WR 134](https://blastrophoto.com/wr-134/): WR 134: 57h 31m of HOO through the ED127 + ASI2600MM, 12 nights.
 - [Small Sgr Star Cloud](https://blastrophoto.com/small-sgr-star-cloud/): Small Sgr Star Cloud: 3h 41m of One-shot colour through the C11 HyperStar + ASI2600MC, 2 nights.
