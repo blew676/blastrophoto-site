@@ -8,7 +8,7 @@ Every picture is shown with the record AstroTracker keeps of how it was made: in
 
 ## Pages
 
-- [Gallery](https://blastrophoto.com/gallery/): 155 finished pictures, 5,212 hours of integration.
+- [Gallery](https://blastrophoto.com/gallery/): 156 finished pictures, 5,266 hours of integration.
 - [Telescopes](https://blastrophoto.com/telescopes/): the telescopes behind the pictures.
 - [About](https://blastrophoto.com/about/): the person behind the pictures.
 - [AstroTracker](https://blastrophoto.com/AstroTracker/): AstroTracker keeps a complete record of every astrophotography project: integration by filter and night, sub quality, calibration, and what to shoot next.
@@ -39,6 +39,7 @@ The other purpose of this website is to promote a new tool I've developed called
 
 The pictures are not offered for training AI models (see robots.txt).
 
+- [omi Per Cloud](https://blastrophoto.com/omi-per-cloud/): omi Per Cloud: 54h 18m of LRGB + Hα through the Pleiades 68 + ASI2600MM, 12 nights.
 - [LDN 1089](https://blastrophoto.com/ldn-1089/): LDN 1089: 27h 14m of Hα + No filter through the C11 HyperStar + ASI2600MC, 8 nights.
 - [vdB 154](https://blastrophoto.com/vdb-154/): vdB 154: 41h 59m of LRGB + Hα through the ED127 Reduced, 9 nights.
 - [Cave Nebula](https://blastrophoto.com/cave-nebula/): Cave Nebula: 72h 25m of LRGB + Hα, OIII through the EdgeHD 8 + ASI2600MM, 11 nights.
@@ -58,7 +59,7 @@ The pictures are not offered for training AI models (see robots.txt).
 - [Ghost of Cassiopeia](https://blastrophoto.com/ghost-of-cassiopeia/): Ghost of Cassiopeia: 50h 41m of LRGB + Hα through the GT81 + ASI585MM, 13 nights.
 - [Heart Nebula](https://blastrophoto.com/heart-nebula/): Heart Nebula: 33h 55m of SHO through the ED127 + ASI2600MM, 8 nights.
 - [Ghost Nebula](https://blastrophoto.com/ghost-nebula/): Ghost Nebula: 41h 24m of LRGB through the EdgeHD 8 + ASI294MM, 8 nights.
-- [IC 63 and IC 59](https://blastrophoto.com/ic-63-and-ic-59/): IC 63 and IC 59: 25h 22m of LRGB + Hα through the Pleiades 68 + ASI2600MM, 8 nights.
+- [IC 63 and IC 59](https://blastrophoto.com/ic-63-and-ic-59/): IC 63 and IC 59: 25h 04m of LRGB + Hα through the Pleiades 68 + ASI2600MM, 8 nights.
 - [The Butterfly Nebula](https://blastrophoto.com/the-butterfly-nebula/): The Butterfly Nebula: 15h 10m of SHO through the GT81 + ASI585MM, 7 nights.
 - [Crescent Nebula](https://blastrophoto.com/crescent-nebula/): Crescent Nebula: 45h 10m of HOO through the ED127 + ASI2600MM, 9 nights.
 - [North America and Pelican](https://blastrophoto.com/north-america-and-pelican/): North America and Pelican: 6h 30m of HOO through the Pleiades 68 + ASI2600MM, 1 night.
