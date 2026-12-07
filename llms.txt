@@ -23,7 +23,7 @@ AstroTracker is a Windows program by Brandon Lewis for astrophotographers. It wa
 
 Status: in beta testing ahead of its public release; it is not yet available to download. People can ask to join the beta with the form on the AstroTracker page.
 
-For how AstroTracker works and how to use it, the complete guide is AstroTracker Explained (it covers version 0.23.3), linked above as a web page and as a PDF.
+For how AstroTracker works and how to use it, the complete guide is AstroTracker Explained (it covers version 0.37.9), linked above as a web page and as a PDF.
 
 ## About
 

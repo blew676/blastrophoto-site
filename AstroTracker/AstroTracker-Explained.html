@@ -119,7 +119,7 @@
   <div class="foot">
     Written for two readers: someone who has never heard of any of this, and an
     astrophotographer deciding whether the program is worth their time.<br>
-    Covers version 0.37.0.
+    Covers version 0.37.9.
   </div>
 </section>
 
@@ -737,7 +737,7 @@
 <h3>The installation</h3>
 
 <p>
-  A single installer, <code>AstroTracker-Setup-0.37.0.exe</code>, about 55 MB. It installs for
+  A single installer, <code>AstroTracker-Setup-0.37.9.exe</code>, about 55 MB. It installs for
   your user account rather than system-wide, which means no administrator prompt — and, more
   usefully, means the program can later update itself without one. It shows the licence
   agreement first, a short one written to be read, then offers a desktop shortcut,
@@ -771,8 +771,8 @@
   <tr><th>Folder</th><th>What it holds</th></tr>
   <tr><td class="term"><code>thumbs</code></td><td>Small previews of the subs it has measured.
   They are made again whenever they are needed, so they are safe to delete.</td></tr>
-  <tr><td class="term"><code>skycache</code></td><td>Sky survey pictures of your targets,
-  fetched once and kept. With an all-sky camera, also up to eight nights of its frames for
+  <tr><td class="term"><code>skycache</code></td><td>The sky map pictures of the subs you
+  open, fetched once and kept. With an all-sky camera, also up to eight nights of its frames for
   the timelapse, roughly 50 MB a night, and what the program has learned about which parts of
   the camera's picture are sky.</td></tr>
   <tr><td class="term"><code>finals</code></td><td>The finished pictures you upload to your
@@ -1910,10 +1910,11 @@
 
 <p>
   <b>Framing preview</b>, in the <b>Rig fit</b> panel, shows how the target sits in your camera's
-  field of view. The program fetches a real photograph of that patch of sky from a survey archive
-  and draws your sensor's rectangle over it. The rectangle stays fixed and horizontal while the
-  sky rotates underneath, so you can set a camera angle and see exactly what will fit — and drag
-  the sky to re-centre the frame. <b>Save framing</b> keeps the angle and centre. When other rigs
+  field of view. The program draws your sensor's rectangle over a chart of that patch of sky,
+  its lines of right ascension and declination, with the target's position and size. The
+  rectangle stays fixed and horizontal while the
+  chart rotates underneath, so you can set a camera angle and see exactly what will fit — and drag
+  the chart to re-centre the frame. <b>Save framing</b> keeps the angle and centre. When other rigs
   have shot the same target, the panel lists them with a <b>View campaign</b> link
   (<em>Finished, and the campaign view</em>).
 </p>
@@ -2065,6 +2066,41 @@
   phone too, so a full drive is not first learnt from the sub that could not be saved.</li>
 </ul>
 
+<h3>Monitoring: every rig on one screen</h3>
+
+<p>
+  The Imaging page has a second view, <b>Monitoring</b>, for a screen of its own &mdash; a spare
+  monitor, a laptop in the observatory &mdash; like the wall of a security room. Every rig imaging
+  tonight is a tile showing its newest sub, with the target, the filter, how far the sequence has
+  got, the guiding, the star size, the camera's temperature and when the next sub is due. The
+  picture changes each time a sub lands, every few minutes; it is not a video. A rig that needs
+  you turns its tile amber or red with the reason written across it: it has stopped, it is waiting
+  for or making its meridian flip, its guiding is poor, its capture PC has gone quiet, or the sky
+  camera sees cloud where it points. A rig that has finished keeps its tile, marked
+  <i>Finished imaging</i>, and the sky camera's newest picture is a tile of its own.
+</p>
+<p>
+  A click on a tile shows that rig large, with its sequence, guide graph, star size through the
+  night and the latest lines from its logs. The view can fill the screen, on another monitor if
+  the browser allows it, keeps the screen awake, and makes a sound when a rig stops or asks for a
+  look. Red light turns the whole view red, so a screen in a dark observatory does not spoil
+  anyone's night vision.
+</p>
+<p>
+  Each tile's picture is drawn at the size the tile is on your screen, so a big monitor gets a
+  sharp one. Even so, a whole sub shrunk to fit a tile cannot show its stars: the camera's frame
+  is six thousand pixels across and a star a few pixels wide. The <b>Aberration inspector</b> (or
+  the A key) shows each sub as nine pieces at full size instead &mdash; its four corners, the
+  middle of each edge and its centre, the view PixInsight's script of that name made familiar.
+  Stars drawn out the same way in all nine pieces mean the mount did not track smoothly
+  (trailing); stars long or soft in some corners only mean the camera is tilted, or sits at the
+  wrong distance from the optics; stars swollen everywhere mean focus. The larger picture from a
+  rig's card on the Imaging page has the same view as a tab, and when AstroTracker's own
+  measurement finds the newest sub's stars trailing or elongated, the tile's star size says so
+  in amber. Ticked in Settings (Sub quality), a sub found trailing turns its rig's whole tile
+  amber, with a chime, once when it starts.
+</p>
+
 <h3>Tonight's sequence as a chain</h3>
 
 <p>
@@ -2138,11 +2174,12 @@
 </p>
 
 <p>
-  N.I.N.A. offers the same through its free <b>Advanced API</b> plugin: the rig PC's address with
-  the plugin's port, such as <code>192.168.1.50:1888</code>, in the same box gives the same
-  panel, with the filter named by N.I.N.A. itself, plus the side of the pier the mount is on, the
-  minutes until its meridian flip, and the guiding error. AstroTracker only ever reads from it;
-  the Rig actions below are Sequence Generator Pro's.
+  N.I.N.A. offers the same through its free <b>Advanced API</b> plugin (port 1888), with the
+  filter named by N.I.N.A. itself, plus the side of the pier the mount is on, the minutes until
+  its meridian flip, the guiding error and the sequence loaded in it. The rig PC's address alone
+  is enough: AstroTracker asks whichever of the two programs is running there, so a rig that runs
+  Sequence Generator Pro one night and N.I.N.A. the next needs nothing changed. Both take the
+  Rig actions below, each with its own menu.
 </p>
 
 <p>
@@ -2288,7 +2325,7 @@
 
 <p>
   Planning works from the standard lists of deep-sky objects: OpenNGC (the NGC and IC catalogues
-  and Messier's list) and the Sharpless, LBN, van den Bergh and Barnard catalogues from the
+  and Messier's list) and the Sharpless, LBN, LDN, van den Bergh and Barnard catalogues from the
   astronomical data centre in Strasbourg. The first time, press <b>Download catalogues</b>; it
   takes under a minute and never needs repeating. They are fetched onto your computer rather
   than shipped inside the program, because their publishers keep the say over redistributing
@@ -2340,12 +2377,14 @@
 
 <p>
   Above the telescopes, <b>From</b> has a switch for each catalogue the targets are drawn from:
-  Messier, Caldwell, Herschel 400, Sharpless, van den Bergh, Barnard, LBN, NGC and IC. Press one
+  Messier, Caldwell, Herschel 400, Sharpless, van den Bergh, Barnard, LBN, LDN, NGC and IC. Press one
   to leave its targets out for every telescope, and again to bring them back; the lists are
   worked out again a moment later. Someone who never shoots dark nebulae switches Barnard off
   once instead of dismissing its objects one at a time. A target that two catalogues list (every
   Messier object is also an NGC or IC object) stays while either is switched on, under the name
-  of the one that is. The choice is kept in the program, so the phone shows the same.
+  of the one that is. The choice is kept in the program, so the phone shows the same. LDN, Lynds'
+  1,787 dark clouds, starts switched off, so that they do not fill every wide-field telescope's
+  list; switch it on to have them suggested.
 </p>
 
 <h3>Worth another visit</h3>
@@ -2363,7 +2402,7 @@
 
 <p>
   The <b>Catalogues</b> panel holds the checklists — Messier, Caldwell, the Herschel 400,
-  Sharpless, van den Bergh, Barnard, LBN, NGC and IC — ticked from where your frames actually
+  Sharpless, van den Bergh, Barnard, LBN, LDN, NGC and IC — ticked from where your frames actually
   pointed rather than from what your folders are called. A galaxy caught in the corner of another
   target's frame counts, and so does data from friends' telescopes; a solid tile was a project's
   target, a dashed one was caught in another frame. Click any object for its details: when it is
@@ -2408,7 +2447,10 @@
   — anything that stays put, such as the mount, houses and a neighbour's lamp, cancels out — and
   anything that lights up against that reference is cloud. Cover is the fraction of sky lit that
   way; haze is then measured from the density of stars still visible in the parts that remain
-  clear.
+  clear. Moonlight, twilight and the camera adjusting its own picture brighten the sky too, but
+  leave its stars where they were; cloud takes them. So the stars have the last word: a sky that
+  has lost them is cloud however evenly the town lights it, and an evening that starts cloudy
+  is measured against the night before's clear sky.
 </p>
 
 <p>
@@ -2463,7 +2505,8 @@
   <p style="margin-top:6pt">Similarly, where the camera software writes both a display JPEG and a
   raw FITS frame, the FITS is what gets measured. The JPEG is re-stretched by the camera software
   as the scene changes — a yard light going out is enough — and one such re-stretch was once read
-  as an overcast sky. The page still <em>shows</em> you the JPEG, which is in colour.</p>
+  as an overcast sky. The page still <em>shows</em> you the JPEG, which is in colour, unless
+  <b>Show</b> in Settings asks for the raw frame: it is grey, and it usually arrives first.</p>
 </div>
 
 <h3>What the cloud reading is used for</h3>
@@ -2496,8 +2539,8 @@
   own reading; the button therefore needs <b>Read cloud cover from the camera during
   darkness</b> (Settings › Sky and weather, on by default). It opens on the most recent night,
   and a <b>Night</b> list at the top offers the others still available, up to about two weeks
-  back. Where the camera writes colour JPEGs, those are what you see; a camera that saves only
-  raw frames plays in grey.
+  back. It plays the kind of picture Settings shows: the camera's colour JPEGs, or its raw
+  frames in grey; a camera that saves only raw frames plays in grey either way.
 </p>
 
 <p>
@@ -3433,13 +3476,15 @@
   waiting or is left for Windows to restart, and sends a push in the afternoon before dark
   when a restart is waiting.</li>
   <li><b>Its sequence, and starting every rig at once.</b> The capture PC's page chooses the
-  SGP sequence file (starting from the one SGP last opened), and the Imaging card shows how
+  SGP sequence file (starting from the one SGP last opened); a rig on N.I.N.A. starts the
+  sequence loaded in N.I.N.A., its gear connected first. The Imaging card shows how
   far each target has got. <b>Start all</b> on the Imaging page starts every ready rig's
   sequence, half a minute apart; <b>Arm for dark</b> starts the rigs you pick when it gets
   dark, but only once you confirm the push sent half an hour before, or, chosen as <b>When
   the sky clears</b>, once the all-sky camera has seen an open sky for a while and no rain is
   forecast, without asking (a push first gives five minutes to cancel); <b>Stop &amp; park
-  all</b>, pressed and held for two seconds, aborts every rig's frame and parks its mount.
+  all</b>, pressed and held for two seconds, aborts every rig's frame and parks its mount
+  (a N.I.N.A. rig's sequence is stopped first, and a later start centres and guides it again).
   These sit in a bar that stays at the top of the Imaging page, above a table of the rigs
   with each one's sequence, what it is doing and its own Start and Park; the rig cards are
   below it as before. Your paired phone can do all of it.</li>
@@ -3717,6 +3762,10 @@ they disappear on their own when the situation is fixed. They cover:</p>
   megabytes; the file you chose is never touched, and the daily backup copies the
   <code>finals</code> folder too. A complete project without a picture shows an empty frame with
   an <b>Upload the final image</b> button; <b>Replace</b> and <b>Remove</b> change it later.
+  A picture can also come in versions made from the same data, with and without H&alpha; say:
+  <b>Add a version</b> asks for each one's name (HaRGB, LRGB, RGB), each is a tab above the
+  picture, and the main one is the picture every other page shows. The project's integration,
+  nights and equipment stay as they are, since they come from its subs.
   Once the picture is in, the program offers to archive the project (<em>Finishing, and
   archiving</em>).
 </p>
@@ -3915,7 +3964,8 @@ they disappear on their own when the situation is fixed. They cover:</p>
   top of the app when a page is open, and — if you set it up — a push to your phone that reaches
   you anywhere. Together they mean you find out whether you are at the computer, in the house,
   or away. A few that only matter when you are sitting at the computer stay off the phone; they
-  are pointed out below.
+  are pointed out below. A click on the Windows notification opens what it is about: the rig's
+  card on the Imaging page, the morning report, or the Updates page in Settings.
 </p>
 
 <h3>The stall alert</h3>
@@ -5201,12 +5251,11 @@ they disappear on their own when the situation is fixed. They cover:</p>
     <td>Off until you enter your own key.</td>
   </tr>
   <tr>
-    <td class="term">Sky survey images</td>
+    <td class="term">Sky map pictures</td>
     <td>CDS hips2fits</td>
-    <td>The coordinates of the patch you are framing. Cached on disk afterwards.</td>
-    <td>Only while a framing preview is on screen: on a project once you press
-    <b>Framing preview</b>, on the New project form once you choose a target, and in a
-    target's details on the Planning page when you have a rig to frame it.</td>
+    <td>The coordinates of the sky around a sub you open as a sky map. Cached on disk
+    afterwards.</td>
+    <td>Only when you open a sub's sky map.</td>
   </tr>
   <tr>
     <td class="term">Target catalogues</td>
@@ -5466,7 +5515,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <div style="margin-top:26pt; padding-top:10pt; border-top:1px solid #c9cfd9; font-family:'Segoe UI',sans-serif; font-size:9.5pt; color:#6a7385;">
   <p style="text-align:left">
-    This document describes AstroTracker 0.37.0. Features are added regularly; the version
+    This document describes AstroTracker 0.37.9. Features are added regularly; the version
     history inside the program, behind the <b>What's new</b> button under Settings › This PC › Support, is always current.
   </p>
 </div>
