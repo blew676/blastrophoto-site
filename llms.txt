@@ -19,7 +19,7 @@ Every picture is shown with the record AstroTracker keeps of how it was made: in
 
 ## AstroTracker
 
-AstroTracker is a Windows program by Brandon Lewis for astrophotographers. It watches the folders the imaging rigs write to, reads each frame's header (it never changes an image file), and keeps a complete record of every project: integration per filter, night and telescope; sub quality, with subs flagged for clouds and trailing; calibration coverage (flats, darks and bias); the night-by-night history; planning for the coming nights; weather; and alerts while imaging. It runs on the user's own PC, and nothing leaves it unless a feature is switched on.
+AstroTracker is a Windows program by Brandon Lewis for astrophotographers. It watches the folders the imaging rigs write to, reads each frame's header (it never changes an image file), and keeps a complete record of every project: integration per filter, night and telescope; sub quality, with subs flagged for clouds and trailing; calibration coverage (flats, darks and bias); the night-by-night history; planning for the coming nights; weather; and alerts while imaging. It runs on the user's own PC and never uploads the user's images or library. It uses the internet for a few things, such as the weather forecast and the update check, all listed at https://blastrophoto.com/AstroTracker/privacy/.
 
 Status: in beta testing ahead of its public release; it is not yet available to download. People can ask to join the beta with the form on the AstroTracker page.
 
