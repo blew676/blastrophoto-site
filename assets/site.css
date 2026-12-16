@@ -590,6 +590,9 @@ body.no-scroll { overflow: hidden; }
   flex-wrap: wrap; gap: 12px; justify-content: space-between; font-family: var(--mono);
   font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint);
 }
+/* (0.8.4) the copyright, then who runs the site; the name spelt as its owner spells it */
+.foot-own { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.foot-name { text-transform: none; }
 
 /* narrow screens: the pictures keep their shape instead of being cropped to the screen */
 @media (max-width: 1000px) {
