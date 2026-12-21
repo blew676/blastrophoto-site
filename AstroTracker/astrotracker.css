@@ -311,3 +311,27 @@
   .at-device-frame::after { top: 9px; height: 10px; }
   .at-phone-more { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
+
+/* ---------------------------------------------------------------- the price (2026-12-21) */
+.at-video-note { margin: 22px auto 0; max-width: 1200px; text-align: center; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.at-sound {
+  position: absolute; left: 16px; bottom: 16px; z-index: 2; height: 44px; padding: 0 18px 0 14px;
+  display: flex; align-items: center; gap: 9px; border-radius: 22px; font-size: 14px; font-family: inherit;
+  background: rgba(7, 7, 8, 0.62); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border: 1px solid rgba(245, 243, 239, 0.3); color: var(--text); cursor: pointer; transition: border-color 0.2s ease;
+}
+.at-sound:hover, .at-sound:focus-visible { border-color: var(--text); }
+.at-sound.is-on .i-waves { display: none; }
+.no-js .at-sound { display: none; }
+@media (max-width: 700px) {
+  /* on a phone both buttons stand under the picture, never over the ad's words */
+  .at-sound { position: relative; left: auto; bottom: auto; margin-top: 14px; height: 40px; }
+  .at .at-play { right: 0; bottom: 0; width: 40px; height: 40px; opacity: 1; }
+}
+.at-buy { padding-top: 104px; scroll-margin-top: var(--header); }
+.at-buy-box { align-items: center; }
+.at-buy-box .p-cta-text { gap: 14px; }
+.at-buy-box .p-actions { margin-top: 8px; }
+.at-buy-box .p-list { flex: 1 1 340px; margin: 0; }
+.at-buy-note { max-width: 720px; margin: 20px auto 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.at-buy-note a, .at .p-status p a { color: var(--text); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--rule); }

@@ -16,14 +16,16 @@ Every picture is shown with the record AstroTracker keeps of how it was made: in
   - [AstroTracker Explained (PDF)](https://blastrophoto.com/AstroTracker/AstroTracker-Explained.pdf)
 - [privacy](https://blastrophoto.com/AstroTracker/privacy/): What AstroTracker keeps on your PC, and the few things that ever leave it.
 - [support](https://blastrophoto.com/AstroTracker/support/): Getting help with AstroTracker and its iPhone app: email, Discord, problem reports and the guide.
+- [license](https://blastrophoto.com/AstroTracker/license/): The AstroTracker end user license agreement: the trial, what a license gives you, refunds and the rest.
+- [thank-you](https://blastrophoto.com/AstroTracker/thank-you/): Thank you for buying AstroTracker: your license key comes by email, and how to enter it.
 
 ## AstroTracker
 
 AstroTracker is a Windows program by Brandon Lewis for astrophotographers. It watches the folders the imaging rigs write to, reads each frame's header (it never changes an image file), and keeps a complete record of every project: integration per filter, night and telescope; sub quality, with subs flagged for clouds and trailing; calibration coverage (flats, darks and bias); the night-by-night history; planning for the coming nights; weather; and alerts while imaging. It runs on the user's own PC and never uploads the user's images or library. It uses the internet for a few things, such as the weather forecast and the update check, all listed at https://blastrophoto.com/AstroTracker/privacy/.
 
-Status: comes out on December 21, 2026; it is not yet available to download.
+Status: on sale since December 21, 2026, for Windows 10 and 11. The trial is the whole program, free for 30 nights, with no account and no card. A license costs $79.99 once (tax included, no subscription) and covers every computer the buyer owns or controls; refunds are given within 30 days without a reason. The license agreement is at https://blastrophoto.com/AstroTracker/license/. An iPhone app is coming in early 2027.
 
-For how AstroTracker works and how to use it, the complete guide is AstroTracker Explained (it covers version 0.37.9), linked above as a web page and as a PDF.
+For how AstroTracker works and how to use it, the complete guide is AstroTracker Explained (it covers version 1.0.0), linked above as a web page and as a PDF.
 
 ## About
 

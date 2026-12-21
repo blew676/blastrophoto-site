@@ -112,14 +112,14 @@
   <p class="sub">Everything it does, and why it does it</p>
   <p class="blurb">
     AstroTracker is a program that keeps track of astrophotography — the hobby of taking
-    photographs of galaxies, nebulae and star clusters from your own back garden. This document
+    photographs of galaxies, nebulae and star clusters from your own backyard. This document
     explains what the program does, feature by feature, from the ground up. It assumes you have
     never pointed a telescope at anything.
   </p>
   <div class="foot">
     Written for two readers: someone who has never heard of any of this, and an
     astrophotographer deciding whether the program is worth their time.<br>
-    Covers version 0.37.9.
+    Covers version 1.0.0.
   </div>
 </section>
 
@@ -198,7 +198,7 @@
   <div class="part">Part Three — How it reads your library</div>
   <div class="entry"><span class="n">8</span>Telling it where your files are</div>
   <div class="entry"><span class="n">9</span>The scan: headers, not pictures</div>
-  <div class="entry"><span class="n">10</span>Recognising your telescopes without being told</div>
+  <div class="entry"><span class="n">10</span>Recognizing your telescopes without being told</div>
   <div class="entry"><span class="n">11</span>Turning photographs into projects</div>
   <div class="entry"><span class="n">12</span>The life of a project</div>
 
@@ -254,7 +254,7 @@
 
 <p>
   Astrophotography is photographing things in deep space — galaxies, nebulae, star clusters —
-  usually from an ordinary back garden. The objects are not small. The Andromeda Galaxy is six
+  usually from an ordinary backyard. The objects are not small. The Andromeda Galaxy is six
   times wider than the full moon in our sky. The problem is not size. The problem is that they
   are unimaginably <em>faint</em>. A camera that photographs a wedding in a thirtieth of a second
   needs, for these, to sit with its shutter open for several minutes, and then to do that again a
@@ -266,7 +266,7 @@
 <p>
   Here is the part that surprises everyone. The finished picture you have seen of the Orion
   Nebula is not one exposure. It is typically between fifty and a thousand separate exposures,
-  each three to ten minutes long, added together by a computer afterwards.
+  each three to ten minutes long, added together by a computer afterward.
 </p>
 
 <p>
@@ -324,7 +324,7 @@
 
 <dl>
   <dt>The mount</dt>
-  <dd>A motorised tripod head that turns slowly westward to cancel the Earth's rotation. Without
+  <dd>A motorized tripod head that turns slowly westward to cancel the Earth's rotation. Without
   it every star becomes a streak. It is the most important and most expensive part, and the one
   that fails most interestingly.</dd>
 
@@ -335,19 +335,19 @@
 
   <dt>The camera</dt>
   <dd>A dedicated astronomy camera, cooled to around −10 °C to reduce that electronic fizz.
-  Usually monochrome — it sees only in grey.</dd>
+  Usually monochrome — it sees only in gray.</dd>
 
   <dt>The filter wheel</dt>
-  <dd>If the camera is monochrome, colour comes from photographing the same object repeatedly
+  <dd>If the camera is monochrome, color comes from photographing the same object repeatedly
   through red, green and blue filters and combining them. There are also <b>narrowband</b>
-  filters that admit only one precise colour of light emitted by glowing gas — hydrogen, oxygen,
-  sulphur — and block everything else, including most moonlight and streetlight. This is how
+  filters that admit only one precise color of light emitted by glowing gas — hydrogen, oxygen,
+  sulfur — and block everything else, including most moonlight and streetlight. This is how
   people photograph nebulae from cities.</dd>
 </dl>
 
 <p>
   On top of that sits the software: a program on a laptop that runs the whole night unattended —
-  slewing to the target, checking it is centred, focusing, and working through a list of
+  slewing to the target, checking it is centered, focusing, and working through a list of
   exposures. Two programs matter for this document: <b>Sequence Generator Pro</b> (usually
   "SGP"), which runs the night, and <b>PHD2</b>, which does guiding.
 </p>
@@ -421,7 +421,7 @@
   The rules around these are fiddly and they are the source of a great deal of wasted work.
   Darks must match the exposure length, the temperature and the camera's gain settings. Flats
   must match the filter and the exact optical arrangement — take the camera off to clean it and
-  every old flat is void. Realise in March that you never shot flats for a set of lights in
+  every old flat is void. Realize in March that you never shot flats for a set of lights in
   November and there is nothing to be done: the data is compromised and you cannot go back,
   because the dust has moved.
 </p>
@@ -451,11 +451,11 @@
   <tr><td class="term">Integration</td><td>Total exposure time added up across every sub.</td></tr>
   <tr><td class="term">Stacking</td><td>Combining all the subs into the final image.</td></tr>
   <tr><td class="term">Rig</td><td>One particular combination of mount, telescope and camera.</td></tr>
-  <tr><td class="term">Target</td><td>The object — a galaxy, a nebula. Usually a catalogue number: M31, NGC 7000, IC 1396.</td></tr>
+  <tr><td class="term">Target</td><td>The object — a galaxy, a nebula. Usually a catalog number: M31, NGC 7000, IC 1396.</td></tr>
   <tr><td class="term">Project</td><td>One target shot on one rig — the unit of work that gets finished.</td></tr>
   <tr><td class="term">FITS</td><td>The file format astronomy uses. Each file carries a text <em>header</em> describing how it was taken.</td></tr>
   <tr><td class="term">Header</td><td>The label inside every FITS file: target, filter, exposure, temperature, date, telescope, camera.</td></tr>
-  <tr><td class="term">Filter</td><td>Coloured glass in the light path. L, R, G, B are broadband; Ha, OIII, SII are narrowband.</td></tr>
+  <tr><td class="term">Filter</td><td>Colored glass in the light path. L, R, G, B are broadband; Ha, OIII, SII are narrowband.</td></tr>
   <tr><td class="term">Arc-second</td><td>An angle: 1/3600 of a degree. The full moon is about 1,800 across.</td></tr>
   <tr><td class="term">FWHM</td><td>How wide a star looks. Smaller is sharper. The main quality number.</td></tr>
   <tr><td class="term">Eccentricity</td><td>How oval a star is. Round is 0. Ovals mean tracking or tilt problems.</td></tr>
@@ -463,8 +463,8 @@
   <tr><td class="term">Seeing</td><td>Atmospheric blurring. Weather, not equipment.</td></tr>
   <tr><td class="term">Transparency</td><td>How much light the sky is letting through — reduced by haze and thin cloud.</td></tr>
   <tr><td class="term">Meridian flip</td><td>Mid-night, the mount must swing to the other side of the pier. A common point of failure.</td></tr>
-  <tr><td class="term">Bortle class</td><td>How dark your sky is, 1 (remote desert) to 9 (city centre).</td></tr>
-  <tr><td class="term">Plate solve</td><td>Identifying exactly where a photograph points by matching its star pattern to a catalogue.</td></tr>
+  <tr><td class="term">Bortle class</td><td>How dark your sky is, 1 (remote desert) to 9 (city center).</td></tr>
+  <tr><td class="term">Plate solve</td><td>Identifying exactly where a photograph points by matching its star pattern to a catalog.</td></tr>
   <tr><td class="term">Gain / offset</td><td>Two camera settings: gain is its sensitivity, offset a small fixed amount added to every reading. Darks are only valid for lights with matching values.</td></tr>
 </table>
 </section>
@@ -541,7 +541,7 @@
 <h3>And the decisions</h3>
 
 <p>
-  Beyond bookkeeping there is a second class of problem: judgement calls that need more
+  Beyond bookkeeping there is a second class of problem: judgment calls that need more
   information than one person can hold.
 </p>
 
@@ -651,7 +651,7 @@
 <p>
   When it does move files — and it can, because filing is half the problem — it never does so
   on its own initiative. Every move is proposed on screen first, confirmed by you, logged, and
-  undoable afterwards. There is also a <b>Read-only mode</b>, under <b>Settings › Library › Safety</b>,
+  undoable afterward. There is also a <b>Read-only mode</b>, under <b>Settings › Library › Safety</b>,
   that disables file movement entirely, for people who would rather it never touched anything.
 </p>
 
@@ -697,9 +697,8 @@
 
 <p>
   The program does reach the internet for a short list of things, set out in full in <em>What
-  leaves your computer</em>: chiefly a weather forecast for your site, a picture of the sky
-  region you are framing, target catalogues, a check for program updates, and push
-  notifications if you turn them on. None of them carries an image of yours.
+  leaves your computer</em>: chiefly a weather forecast for your site, target catalogs, a
+  check for program updates, and push notifications if you turn them on. None of them carries an image of yours.
 </p>
 
 <h3>5. Measure, do not assume</h3>
@@ -737,11 +736,11 @@
 <h3>The installation</h3>
 
 <p>
-  A single installer, <code>AstroTracker-Setup-0.37.9.exe</code>, about 55 MB. It installs for
+  A single installer, <code>AstroTracker-Setup-1.0.0.exe</code>, about 55 MB. It installs for
   your user account rather than system-wide, which means no administrator prompt — and, more
-  usefully, means the program can later update itself without one. It shows the licence
-  agreement first, a short one written to be read, then offers a desktop shortcut,
-  a "start when I sign in" option, and an optional install of Syncthing, unticked to begin with
+  usefully, means the program can later update itself without one. It shows the license
+  agreement first, written to be read, then offers a desktop shortcut,
+  a "start when I sign in" option, and an optional install of Syncthing, unchecked to begin with
   (a free file-syncing tool, used later if you need to bring subs or log files over from a
   separate observatory PC).
 </p>
@@ -771,9 +770,8 @@
   <tr><th>Folder</th><th>What it holds</th></tr>
   <tr><td class="term"><code>thumbs</code></td><td>Small previews of the subs it has measured.
   They are made again whenever they are needed, so they are safe to delete.</td></tr>
-  <tr><td class="term"><code>skycache</code></td><td>The sky map pictures of the subs you
-  open, fetched once and kept. With an all-sky camera, also up to eight nights of its frames for
-  the timelapse, roughly 50 MB a night, and what the program has learned about which parts of
+  <tr><td class="term"><code>skycache</code></td><td>With an all-sky camera, up to eight
+  nights of its frames for the timelapse, roughly 50 MB a night, and what the program has learned about which parts of
   the camera's picture are sky.</td></tr>
   <tr><td class="term"><code>finals</code></td><td>The finished pictures you upload to your
   projects, each kept as a JPEG to view and a small one for lists. The file you uploaded stays
@@ -804,10 +802,12 @@
 
 <p>
   Before those steps the wizard asks one thing: <b>What is this PC for?</b> The answer is
-  nearly always <b>My main PC</b>, the one with your library. <b>A capture PC</b> is for the PC
-  that runs the telescope: there AstroTracker is a much smaller thing with one page of its own,
-  no library and no licence key, and none of the steps below. Where it finds capture programs'
-  logs and no library it says that the PC looks like a capture PC, and leaves the choice to you.
+  nearly always <b>My main PC</b>, the one with your library, whether or not it also runs a
+  telescope. <b>A capture PC</b> is only for a PC that runs a telescope while your library is
+  on another PC: there AstroTracker is a much smaller thing with one page of its own, no library
+  and no license key, and none of the steps below. Where it finds capture programs on the PC it
+  says so, and that this is still your main PC if your images stay here too; it never chooses
+  for you.
 </p>
 
 <ol>
@@ -822,10 +822,10 @@
   <b>Continue while it scans</b> moves on to the next step, and a scan that is interrupted
   picks up where it left off.</li>
   <li><b>Rigs.</b> The telescope-and-camera combinations the scan found. It works these out
-  by itself from the files — see <em>Recognising your telescopes without being told</em> — so
+  by itself from the files — see <em>Recognizing your telescopes without being told</em> — so
   this step has something to show only once the scan has found light frames. What you add is
-  what the headers cannot say: a name you recognise, whether the camera is a colour one (a
-  mono and a colour version of the same camera often look identical in the headers), the folder
+  what the headers cannot say: a name you recognize, whether the camera is a color one (a
+  mono and a color version of the same camera often look identical in the headers), the folder
   names that belong to it, an owner if the data is a friend's, and details such as which
   filters it carries.</li>
   <li><b>Sites.</b> Where you observe from: a name, latitude, longitude and, if you like,
@@ -837,14 +837,19 @@
   horizon, and how much the moon will hurt.</li>
   <li><b>Capture PCs</b> (optional). Your capture software's log files (PHD2's for guiding,
   SGP's or N.I.N.A.'s for the night's sequence) and how full its drive is are on the PC that
-  runs the telescope. The easy way to bring them over is to install AstroTracker on that PC
-  too: the same installer, answering <b>A capture PC</b> on its first screen. It finds the
-  capture programs and where the images are saved, keeps a small folder beside the images, and
-  whatever already copies your images to this PC brings that folder along. The step lists each
-  capture PC as it checks in. <b>Set up the capture PC manually</b> is the other choice: the
-  steps for sharing the log folders yourself with Syncthing, with a <b>Check folder</b> button
-  that counts the logs it finds.</li>
-  <li><b>Phone</b> (optional). Two tickboxes, <b>Allow phone access on this network</b> and
+  runs the telescope. The step offers three ways. When another PC runs the telescope, the easy
+  way is to install AstroTracker on that PC too: the same installer, answering <b>A capture
+  PC</b> on its first screen. It finds the capture programs and where the images are saved,
+  keeps a small folder beside the images, and whatever already copies your images to this PC
+  brings that folder along. The step lists each capture PC as it checks in. <b>Set up the
+  capture PC manually</b> gives the steps for sharing the log folders yourself with Syncthing,
+  with a <b>Check folder</b> button that counts the logs it finds. <b>This PC runs it too</b>
+  is for one PC that runs the telescope and holds the library: AstroTracker reads PHD2's,
+  SGP's and N.I.N.A.'s logs right where those programs keep them. It lists each program it
+  found with its newest log, and checks the rigs whose subs arrive where this PC's SGP or
+  N.I.N.A. saves them; with no rig yet, the first rig the scan finds there is given the
+  choice.</li>
+  <li><b>Phone</b> (optional). Two checkboxes, <b>Allow phone access on this network</b> and
   <b>Send push notifications through ntfy</b>, each with the steps to set up your phone — see
   <em>Your phone</em>.</li>
 </ol>
@@ -868,7 +873,11 @@
   Planning, Active, Finished, Organize and Guides. At the right are a
   bell for <b>Alerts</b>, with the number waiting on it, and a gear for <b>Settings</b>. In a
   narrow window the tabs keep only their icons, and resting the pointer on one gives its name;
-  in a phone's browser the last two fold under <b>More</b>.
+  in a phone's browser the last two fold under <b>More</b>. A new install opens in the
+  <b>Glass</b> look, see-through panels over a night-blue background; <b>Classic</b>, plain dark
+  panels, is the other. On a wide screen the <b>Console</b> layout puts the pages down the left
+  and tonight down the right of every page. Both are chosen under Settings › General ›
+  Appearance (<em>Settings</em>).
 </p>
 </section>
 
@@ -896,16 +905,16 @@
   noon, so it can never run out in the middle of a session. Installing at eleven at night does
   not cost you a night either: whatever time you start, you get all thirty. For the last week
   a banner across the top of every page counts the nights down and names the morning the trial
-  ends, with a <b>Buy a licence</b> link beside it. If your phone receives AstroTracker's
+  ends, with a <b>Buy a license</b> link beside it. If your phone receives AstroTracker's
   notifications it is told as well, when seven, three and one nights are left and again when
   the trial ends, so the alerts never simply go quiet.
 </p>
 
 <div class="note">
   <span class="label">Why it works this way</span>
-  <p>AstroTracker is partly a safety monitor — it is what tells you at 2 a.m. that your telescope
-  has stopped producing frames. Software like that must not choose the middle of the night to
-  announce a commercial deadline. If the trial does run out while a rig is imaging, it keeps
+  <p>AstroTracker may be what tells you at 2 a.m. that your telescope has stopped producing
+  frames. It is not a safety system (see <em>What it does not do</em>), but software you watch
+  a night with must not choose the middle of it to announce a commercial deadline. If the trial does run out while a rig is imaging, it keeps
   watching that session and stops in the morning instead.</p>
 </div>
 
@@ -923,11 +932,13 @@
   measured, and the morning summary, the stall and rain alerts and the season reminders are no
   longer sent. On the pages, every change to your library is turned down: grading a photograph,
   writing a note, setting a goal, changing a project's status, starting a scan, moving files.
+  <b>Undo</b> still works, so a move made before then can always be put back, and a Tidy my
+  library run can still be stopped and undone, however long putting it back takes.
 </p>
 
 <p>
   The program says so plainly. When it is opened after the trial has ended it shows one page
-  first: <b>Your trial has expired</b>, a <b>Buy a licence</b> button that opens the AstroTracker
+  first: <b>Your trial has expired</b>, a <b>Buy a license</b> button that opens the AstroTracker
   website, and the box to paste a key into. <b>Look at my library</b> puts that page away, and
   every page behind it still opens and can still be read, under a banner that carries the same
   two buttons. Try to change something and the page comes back, so a change that was turned down
@@ -938,17 +949,17 @@
   A few things carry on, because they look after what you already have rather than adding to
   it: the daily backup and <b>Back up now</b>, checking for and installing updates, and saving
   a problem report from Settings › This PC › Support. Settings can still be changed too, so phone access
-  and notifications can always be switched off, and Settings › This PC › Licence stays open, since that
+  and notifications can always be switched off, and Settings › This PC › License stays open, since that
   is where the key goes. Entering a key restores the rest immediately, with nothing to re-scan
   and nothing lost, because nothing was ever taken away.
 </p>
 
-<h3>What a licence is</h3>
+<h3>What a license is</h3>
 
 <p>
-  A licence costs <b>US$79.99</b> and is bought <b>once</b>, on the AstroTracker website
+  A license costs <b>US$79.99</b> and is bought <b>once</b>, on the AstroTracker website
   (the seller may add the sales tax your country requires). There is no subscription and
-  nothing to renew: the licence does not expire.
+  nothing to renew: the license does not expire.
 </p>
 
 <table>
@@ -963,13 +974,13 @@
     goes on working with the edition you bought, without limit of time, whether you upgrade or
     not. A change of version number alone is never a new edition.</td></tr>
   <tr><td class="term">Refunds</td><td>Within 30 days of buying, in full, with no reason
-    needed. Write to the address in the licence agreement.</td></tr>
+    needed. Write to the address in the license agreement.</td></tr>
 </table>
 
 <p>
-  The terms are short and written to be read. The installer shows the <b>licence agreement</b>
-  before it installs anything, and it stays readable afterwards from the bottom of
-  Settings › This PC › Licence, beside the privacy statement and the open-source notices. One section of
+  The terms are short and written to be read. The installer shows the <b>license agreement</b>
+  before it installs anything, and it stays readable afterward from the bottom of
+  Settings › This PC › License, beside the privacy statement and the open-source notices. One section of
   it is worth reading before you rely on the program: AstroTracker is an aid and not a
   safeguard. It can miss things or be late, a notification may not arrive, and it should never
   be the only thing standing between a telescope and the weather.
@@ -978,14 +989,14 @@
 <h3>The key, and what it does not do</h3>
 
 <p>
-  A licence key is a short piece of text that arrives by email. You paste it into
-  Settings › This PC › Licence, press <b>Use this key</b>, and that is the whole procedure.
+  A license key is a short piece of text that arrives by email. You paste it into
+  Settings › This PC › License, press <b>Use this key</b>, and that is the whole procedure.
 </p>
 
 <p>
-  It is verified <b>on your own computer, offline</b>. There is no activation server, no licence
+  It is verified <b>on your own computer, offline</b>. There is no activation server, no license
   server, no account to log into, and no periodic check-in. Nothing is transmitted when you
-  enter a key, when it is checked, or ever afterwards. An observatory PC with no internet
+  enter a key, when it is checked, or ever afterward. An observatory PC with no internet
   connection at all behaves exactly like one online.
 </p>
 
@@ -1036,7 +1047,7 @@
   <tr>
     <td class="term">Archive</td>
     <td>Finished data, usually on a NAS or large external drive. Nothing new appears here except
-      when you move a completed project in.</td>
+      when you move a finished project in.</td>
     <td>Scanned on a schedule — every six hours by default — or on demand.</td>
   </tr>
   <tr>
@@ -1125,7 +1136,7 @@
 </p>
 
 <p>
-  <b>Processed files outside those folders</b> are recognised too. A master dark, a calibrated or
+  <b>Processed files outside those folders</b> are recognized too. A master dark, a calibrated or
   aligned sub, a stacked channel or a finished picture kept beside your subs is listed but never
   counted. PixInsight carries the original subs' header keywords into what it makes, so a
   calibrated sub still says "light" and still names the capture program; what gives it away is
@@ -1135,7 +1146,7 @@
 
 <p>
   It notices <b>files whose names begin with <code>BAD_</code></b> and treats that as a human
-  judgement to be preserved rather than a naming accident. If you have been marking bad frames
+  judgment to be preserved rather than a naming accident. If you have been marking bad frames
   that way for years, the program keeps that opinion. A sub sitting in a folder called
   <code>bad</code>, <code>rejected</code>, <code>reject</code>, <code>quarantine</code> or
   <code>trash</code> is read the same way.
@@ -1201,7 +1212,7 @@
   An observing night crosses midnight, so a frame taken at 1 a.m. on the 14th belongs to the
   night of the 13th. AstroTracker dates every night by its evening, which is how
   astrophotographers already speak, and keeps the frame's own clock time separately. A single
-  sub, though, is labelled with the calendar date and time it was taken: one from seven minutes
+  sub, though, is labeled with the calendar date and time it was taken: one from seven minutes
   past midnight reads <code>2026-07-14 00:07</code>, and hovering over it shows the night it
   belongs to, "Night of 2026-07-13".
 </p>
@@ -1218,7 +1229,7 @@
 <h3>After the first scan</h3>
 
 <p>
-  The first scan is the only slow one. Afterwards the program keeps track of what it has already
+  The first scan is the only slow one. Afterward the program keeps track of what it has already
   seen, so a re-scan only looks at what changed. Working drives are watched continuously: a file
   appearing during the night is picked up within seconds and appears in the live view without
   you having to press <b>Scan</b>; <em>The watcher</em> describes how.
@@ -1233,7 +1244,7 @@
 
 <section class="chapter">
 <p class="chapter-num">Part Three · Chapter 10</p>
-<h2>Recognising your telescopes without being told</h2>
+<h2>Recognizing your telescopes without being told</h2>
 
 <p class="lead">
   A surprisingly hard problem with a clean solution, and one of the parts of the program most
@@ -1292,10 +1303,13 @@
 
 <p>
   So before it creates a rig, the scanner checks whether the newcomer is one you already have:
-  a focal length within 2 per cent of an existing rig's, and the same sensor once the binning
+  a focal length within 2 percent of an existing rig's, and the same sensor once the binning
   is undone. If so, the frames join that rig and it simply gains a second fingerprint. The same
   check absorbs a focal length written slightly differently in the header, as happens when a
-  capture profile is edited. Each rig under Settings › Equipment lists the fingerprints each rig has collected and
+  capture profile is edited. Two telescopes of nearly the same focal length with the same camera
+  are another matter, so the folders have a say: when the newcomer's lights sit in another rig's
+  folder, or in a folder of their own beside the rig's, they get a rig of their own. Each rig
+  under Settings › Equipment lists the fingerprints each rig has collected and
   the binnings it has been seen at; its <b>Binning</b> setting is just the one you normally
   shoot at, and frames at another binning still belong to the rig.
 </p>
@@ -1319,14 +1333,14 @@
   The solution follows the physics. A dark frame is a property of the <em>camera body</em>, not
   of the telescope — one camera used on three telescopes needs only one set of darks. So
   AstroTracker matches calibration frames on a shorter <b>camera fingerprint</b>: pixel size,
-  image dimensions and binning, plus the folder they were found in. Darks are then organised by
+  image dimensions and binning, plus the folder they were found in. Darks are then organized by
   camera body rather than by rig, and a light frame matches the darks of its rig's camera.
 </p>
 
 <p>
   Two identical camera models are told apart where it matters — by which telescope they were
   shot on, by a folder named after the rig, or by you when it genuinely cannot be determined.
-  This also keeps a monochrome and a colour version of the same sensor from being confused.
+  This also keeps a monochrome and a color version of the same sensor from being confused.
 </p>
 
 <div class="warn">
@@ -1352,7 +1366,9 @@
   and then it shares your fingerprint. There the folder decides. <b>Split by folder…</b> under
   Settings › Equipment › Rigs gives the frames under a folder name you choose (the folder their data arrives in,
   say) a rig of their own with your friend as owner, and later frames in that folder follow it.
-  Frames with no such folder in their path always stay with your own rig.
+  Frames with no such folder in their path always stay with your own rig. The same tool takes
+  apart two of your own telescopes that were mixed into one rig, and a project caught between
+  them moves out whole, rather than being split in two.
 </p>
 </section>
 
@@ -1362,7 +1378,7 @@
 
 <p class="lead">
   A <b>project</b> is one target shot on one rig. It is the unit that gets planned, tracked and
-  finished, and everything on the Active page is organised around it.
+  finished, and everything on the Active page is organized around it.
 </p>
 
 <p>
@@ -1386,13 +1402,13 @@
   <li><b>The same folder, under the same name.</b> A sub joins a project that already has subs
   in its target folder, if its target name matches, wherever the telescope was pointing. Night,
   filter and flats subfolders count as part of the target folder. This keeps a mosaic's panels,
-  or a target you re-centred halfway through, together as one project when they share a
+  or a target you re-centered halfway through, together as one project when they share a
   folder.</li>
   <li><b>Where the telescope was pointing.</b> Otherwise the coordinates in the header decide,
-  whatever the target name says. A sub joins the nearest project within 35 per cent of the
+  whatever the target name says. A sub joins the nearest project within 35 percent of the
   narrower side of the rig's field of view (about a third of a degree for a field 1.4 by 0.9
   degrees; half a degree when the field is not known), or up to three times as far when the
-  target name matches as well. This is what catches a name left blank, misspelt or still set to
+  target name matches as well. This is what catches a name left blank, misspelled or still set to
   last night's target, and the same object written two ways: M31 one night, Andromeda the
   next.</li>
   <li><b>The name, when there is no pointing.</b> Subs whose headers carry no coordinates,
@@ -1406,7 +1422,9 @@
   that none of the rules place starts a new project, named after its target; the project page's
   <b>Rename</b> changes that. A project you created yourself before shooting takes part too,
   provided you gave it a rig and the program knew where the target is, so the first night's
-  subs find it by pointing.
+  subs find it by pointing. Where a project is on the sky is worked out from all its subs, not
+  from the first one, so a single bad reading from the mount cannot put it in the wrong place,
+  or the wrong constellation.
 </p>
 
 <div class="note">
@@ -1419,7 +1437,7 @@
 
 <p>
   The last two rules only ever lead to a project whose status fits where the sub lives: subs in
-  a Current work folder never join a Complete or Cancelled project, and subs in an Archive join
+  a Current work folder never join a Complete or Canceled project, and subs in an Archive join
   only Complete ones, so an old archive is never pulled into this season's work.
   A target you return to after finishing its project therefore starts a new project, unless the
   new subs are saved, under the same name, into the very folder where the finished project's own
@@ -1449,7 +1467,7 @@
 <p>
   N.I.N.A.'s standard layout is the same situation on purpose: a whole night is filed by date and
   frame type, with no folder per target, so every target of the night shares one folder. Those
-  date folders are recognised for what they are, nothing offers to move their subs apart, and the
+  date folders are recognized for what they are, nothing offers to move their subs apart, and the
   night's flats count for every target in them.
 </p>
 
@@ -1468,7 +1486,7 @@
 </p>
 
 <p>
-  The same care applies before anything moves. Flats, darks and bias count towards a project
+  The same care applies before anything moves. Flats, darks and bias count toward a project
   whose lights share their folder and were taken with the same camera and binning: a flat from
   another camera could not calibrate them. Where two such projects share it, a frame in a Night
   folder counts for the project whose lights alone are in that Night folder, whatever its file
@@ -1490,7 +1508,7 @@
 <p>
   Projects move through a small set of states. The important design rule is that
   <b>status only ever moves forward</b>: where its files sit can move a project on to Processing
-  or Complete, never back, and a project you mark Complete or Cancelled is left as it is.
+  or Complete, never back, and a project you mark Complete or Canceled is left as it is.
 </p>
 
 <table>
@@ -1500,7 +1518,7 @@
   <tr><td class="term">Processing</td><td>Done shooting, now editing.</td><td>Automatically once all its light frames are in a Processing stage folder.</td></tr>
   <tr><td class="term">Complete</td><td>Finished.</td><td>By you, or automatically once all its light frames are in the archive.</td></tr>
   <tr><td class="term">Postponed</td><td>Set aside, will resume.</td><td>By you, with a reason.</td></tr>
-  <tr><td class="term">Cancelled</td><td>Abandoned.</td><td>By you.</td></tr>
+  <tr><td class="term">Canceled</td><td>Abandoned.</td><td>By you.</td></tr>
 </table>
 
 <h3>Postponed, and the season reminder</h3>
@@ -1556,7 +1574,7 @@
 
 <p>
   When you are ready to tidy, <b>Archive finished projects</b> on the Organize page moves a
-  completed project into your archive as one logged, undoable batch: its lights and flats, night
+  Complete or Canceled project into your archive as one logged, undoable batch: its lights and flats, night
   folders and all, one copy of each, and the processing the library survey found for it (see
   <em>Organize — moving files safely</em>).
 </p>
@@ -1651,7 +1669,7 @@
   light frames, a <b>Last night</b> card
   follows with what each project gained and buttons to deal with the flagged subs
   (<em>The morning summary</em> describes it). A <b>+ Plan a target</b> link leads to the
-  Planning page, which is where tonight's chart, the recommendations and the catalogue
+  Planning page, which is where tonight's chart, the recommendations and the catalog
   checklists are.
 </p>
 
@@ -1662,6 +1680,14 @@
   are the names of its biggest projects, and any postponed ones with when their target is back
   in the sky. A friend's telescope carries its owner's name, and retired telescopes come last,
   under their own heading.
+</p>
+
+<p>
+  The cards come with the most hours first. <b>Arrange rigs</b> lets you put them in your own
+  order: drag a card onto another's place, or use <b>← Earlier</b> and <b>Later →</b> on a phone,
+  where dragging with a finger does not work, then <b>Done</b>. A card moves only among its own
+  kind (your rigs, a friend's, the retired ones). The Finished page keeps the same order, and
+  <b>Most hours first</b> puts it back.
 </p>
 
 <p>
@@ -1676,7 +1702,7 @@
   scaled to its own goal with a marker at 100%, so a glance tells you that red is finished and
   blue is halfway; a total goal adds one bar of its own, showing how much of it is done.
   Otherwise the bars scale to the largest filter, which still shows imbalance — a common and
-  easily missed problem, since colour data shot in unequal amounts limits the whole image to
+  easily missed problem, since color data shot in unequal amounts limits the whole image to
   whichever channel is weakest.
 </p>
 
@@ -1745,7 +1771,7 @@
 <h3>Your actual horizon</h3>
 
 <p>
-  Nobody images from an open plain. There are trees, a neighbour's roof, a hill. AstroTracker
+  Nobody images from an open plain. There are trees, a neighbor's roof, a hill. AstroTracker
   lets you describe your real horizon as a list of compass bearing and altitude pairs —
   <code>0:20, 90:35, 180:15, 270:25</code> means twenty degrees of trees to the north,
   thirty-five degrees of something to the east, and so on — or a single number for a flat
@@ -1774,7 +1800,7 @@
 
 <p>
   Meaning: the narrowband filters will barely notice tonight's moon, oxygen will suffer
-  moderately, and there is no point shooting broadband colour at all. On the project cards the
+  moderately, and there is no point shooting broadband color at all. On the project cards the
   same verdict is shortened to the <b>tonight</b> badge. <em>The moon, and which filters survive
   it</em> explains how that is computed and why it is more trustworthy than a rule of thumb.
 </p>
@@ -1818,7 +1844,7 @@
 <p>
   Flats that no project claims, kept one folder above the lights (an ASIAIR's
   <code>Autorun\Flat</code>, or a mosaic's flats beside its panel folders), count for the lights
-  beneath them, matched by date. A one-shot-colour camera takes its flats with no filter, as it
+  beneath them, matched by date. A one-shot-color camera takes its flats with no filter, as it
   takes its lights, and the table shows that filter as <b>OSC</b>.
 </p>
 
@@ -1862,8 +1888,8 @@
 <p>
   The bands, and the patch of pixels the noise is judged over (3 × 3 by default), are yours to set
   under <b>How much more?</b> on the Settings page, because what counts as clean is one imager's
-  eye rather than a textbook figure. On a one-shot-colour camera each pixel's noise is judged
-  against pixels of its own colour, since the red, green and blue sky levels differ by far more
+  eye rather than a textbook figure. On a one-shot-color camera each pixel's noise is judged
+  against pixels of its own color, since the red, green and blue sky levels differ by far more
   than the noise does.
 </p>
 
@@ -1914,7 +1940,7 @@
   its lines of right ascension and declination, with the target's position and size. The
   rectangle stays fixed and horizontal while the
   chart rotates underneath, so you can set a camera angle and see exactly what will fit — and drag
-  the chart to re-centre the frame. <b>Save framing</b> keeps the angle and centre. When other rigs
+  the chart to re-center the frame. <b>Save framing</b> keeps the angle and center. When other rigs
   have shot the same target, the panel lists them with a <b>View campaign</b> link
   (<em>Finished, and the campaign view</em>).
 </p>
@@ -1924,7 +1950,7 @@
   will the whole of the Veil Nebula fit, or do I need to rotate the camera, or is this the wrong
   telescope for this object entirely? The panel's first line gives the answer in words, such as
   <b>comfortable</b>, <b>tight fit</b> or <b>mosaic, about 4 panels</b>, with the share of the
-  frame's short side the target spans, from its size in the catalogue or one you enter under
+  frame's short side the target spans, from its size in the catalog or one you enter under
   <b>Target size, arcmin</b>. Until you save a framing, the preview opens at the angle your frames
   were actually shot at.
 </p>
@@ -1974,7 +2000,7 @@
 <p>
   The <b>Files</b> list at the bottom shows each file with its type, filter, exposure, night,
   time (in UTC), gain, temperature, rotation and grade, and a <b>Show</b> button that opens its
-  folder with the file selected. Tick files (the box at the top ticks them all) and <b>Move
+  folder with the file selected. Check files (the box at the top checks them all) and <b>Move
   to…</b> sends them to another project, or to a <b>New project…</b> on the same rig. Nothing
   moves on disk, and files placed this way stay where you put them when the folders are scanned
   again (<em>Turning photographs into projects</em>).
@@ -2043,6 +2069,14 @@
   are getting bigger". The flags are explained in <em>Review — judging your photographs</em>.</li>
   <li><b>The seeing estimate</b>, in arc-seconds with a plain-language band from excellent to
   bad.</li>
+  <li><b>The moon near the target.</b> When the moon will come near what the rig is taking
+  tonight, while both are up in the dark, a moon chip says how near: close enough for some
+  gradient, a strong one, or the moon crossing the frame itself. The distances are wider for
+  broadband filters and for a brighter moon. A click opens a chart of that night: the moon's
+  path past the target with its times, the moon at its size and phase, the rig's frame, and the
+  distances at which a gradient begins. The same chips are in the rig table and in <b>Start
+  all</b>. They are estimates to plan by, drawn from measured gradients, not a promise of a
+  clean or spoiled frame.</li>
   <li><b>Cloud over the target.</b> With an all-sky camera at your home site, a warning such as
   <b>clouds over M31: 45%</b> appears once the camera sees 30 percent cover or more in the
   direction of the rig's target.</li>
@@ -2063,7 +2097,7 @@
   roughly how many nights that is at the rig's recent rate; and Windows Update, only when there
   is something to say, such as a restart waiting (since when, and when the PC last restarted).
   The drive turns amber under the limit set in Settings, and a warning goes out once, to the
-  phone too, so a full drive is not first learnt from the sub that could not be saved.</li>
+  phone too, so a full drive is not first learned from the sub that could not be saved.</li>
 </ul>
 
 <h3>Monitoring: every rig on one screen</h3>
@@ -2072,7 +2106,7 @@
   The Imaging page has a second view, <b>Monitoring</b>, for a screen of its own &mdash; a spare
   monitor, a laptop in the observatory &mdash; like the wall of a security room. Every rig imaging
   tonight is a tile showing its newest sub, with the target, the filter, how far the sequence has
-  got, the guiding, the star size, the camera's temperature and when the next sub is due. The
+  gotten, the guiding, the star size, the camera's temperature and when the next sub is due. The
   picture changes each time a sub lands, every few minutes; it is not a video. A rig that needs
   you turns its tile amber or red with the reason written across it: it has stopped, it is waiting
   for or making its meridian flip, its guiding is poor, its capture PC has gone quiet, or the sky
@@ -2091,20 +2125,26 @@
   sharp one. Even so, a whole sub shrunk to fit a tile cannot show its stars: the camera's frame
   is six thousand pixels across and a star a few pixels wide. The <b>Aberration inspector</b> (or
   the A key) shows each sub as nine pieces at full size instead &mdash; its four corners, the
-  middle of each edge and its centre, the view PixInsight's script of that name made familiar.
+  middle of each edge and its center, the view PixInsight's script of that name made familiar.
   Stars drawn out the same way in all nine pieces mean the mount did not track smoothly
   (trailing); stars long or soft in some corners only mean the camera is tilted, or sits at the
   wrong distance from the optics; stars swollen everywhere mean focus. The larger picture from a
   rig's card on the Imaging page has the same view as a tab, and when AstroTracker's own
   measurement finds the newest sub's stars trailing or elongated, the tile's star size says so
-  in amber. Ticked in Settings (Sub quality), a sub found trailing turns its rig's whole tile
+  in amber. Checked in Settings (Sub quality), a sub found trailing turns its rig's whole tile
   amber, with a chime, once when it starts.
+</p>
+<p>
+  Beside it, the <b>Sky map</b> tab shows where the sub lives in the night sky: a chart of the 60
+  degrees around it, with the sub's frame drawn at the angle the camera took it, the stars to
+  magnitude 5, the constellations' figures and names, and lines of right ascension and
+  declination. It is drawn on your PC; nothing is fetched for it.
 </p>
 
 <h3>Tonight's sequence as a chain</h3>
 
 <p>
-  The card also draws the night as a chain of steps: sequence started, target acquired, centred,
+  The card also draws the night as a chain of steps: sequence started, target acquired, centered,
   guiding, focused, imaging, ended. The step the rig is currently on is highlighted with its
   time. Steps where something went wrong turn amber or red, and underneath is a count of the
   night's incidents — guide star lost, recovery attempts, meridian flips, warnings.
@@ -2151,7 +2191,7 @@
   doing this second. Sequence Generator Pro runs a small service on the observatory PC; enter
   that PC's address as the rig's <b>Capture program API</b> under Settings › Equipment › Rigs and the card gains a
   <b>Rig now</b> panel showing the camera's state and temperature, which filter is in the beam,
-  where the focuser is, and whether the mount is parked, slewing or tracking. It recognises an
+  where the focuser is, and whether the mount is parked, slewing or tracking. It recognizes an
   autofocus run while it is happening. A rig with an address keeps its card all day, so the panel
   is there before the night's first sub.
 </p>
@@ -2199,7 +2239,7 @@
   <p>Sequence Generator Pro's service has <b>no password of any kind</b>. Anyone who can reach
   that port on your network can park your mount. Windows blocks the port until you allow it, and
   the guide inside the program gives you a firewall rule that restricts it to the one PC running
-  AstroTracker. Leave control switched off and the program is strictly read-only.</p>
+  AstroTracker. Leave control switched off and AstroTracker only ever reads from that rig.</p>
   <p style="margin-top:6pt">One thing the service cannot do at any price is <em>stop a
   sequence</em> — there is only a start command. Aborting a frame stops that frame and SGP begins
   the next one. If clouds arrive, aborting and parking is the closest you can get remotely.</p>
@@ -2220,21 +2260,38 @@
 <h3>The forecast</h3>
 
 <p>
-  A week of hourly cloud cover, from Open-Meteo — a free service needing no account or key — under
-  a line giving tonight's verdict and its best clear stretch. It scrolls sideways, each night's
-  dark hours are outlined so you can see at a glance which nights are actually usable, likely rain
-  is marked with a blue dot, and a row of chips, one per night with its clear hours, jumps to any
-  night. Planning Thursday from Monday morning works.
+  Seven whole nights of hourly forecast, from Open-Meteo, credited on the page. It reads cloud at
+  each height (low, middle and high), temperature, dew point, humidity, wind, and the chance and
+  amount of rain, and the page shows it in one of two ways, chosen under Settings › General ›
+  Appearance:
+</p>
+
+<ul>
+  <li><b>Hour by hour</b>, the one a new install starts with: every hour of the week as a column,
+  with an icon for the sky, the cloud at each height, rain, temperature, dew point, humidity, the
+  risk of dew on the optics, and wind. Each night's dark hours are outlined, so you can see at a
+  glance which nights are actually usable.</li>
+  <li><b>Tonight and the week</b>: tonight large, its hours as cards, and the week's nights as
+  cards under it, each with its clear hours; pick one to see it.</li>
+</ul>
+
+<p>
+  Either way a line gives tonight's verdict, its clear hours and its best clear stretch, rain is
+  said in plain words, and under the forecast a <b>Sun and moon</b> card gives sunset, the start
+  of darkness, dawn and sunrise, the moon's phase and its moonless stretch. Planning Thursday from
+  Monday morning works. If the forecast cannot be fetched for a while, the last one fetched is
+  shown for up to twelve hours.
 </p>
 
 <p>
   Members of <b>Astrospheric</b> (a forecasting service for astronomers, covering North America,
   Greenland, Iceland, Ireland and the UK) can add its forecast underneath: three rows, cloud,
-  seeing and transparency, hour by hour for about 82 hours, in Astrospheric's own colours. It
+  seeing and transparency, hour by hour for about 82 hours, in Astrospheric's own colors. It
   needs your own Astrospheric Professional key, entered in Settings, and each request spends a
-  few of that key's monthly credits, which AstroTracker is careful with. It is labelled a
-  preview because Astrospheric promises nothing of the interface it relies on. The verdict,
-  the rain alert and the planner stay with Open-Meteo.
+  few of that key's monthly credits, which AstroTracker is careful with. Its strip is headed as
+  Astrospheric's, so it is not mistaken for the forecast above it, and it is labeled a preview
+  because Astrospheric promises nothing of the interface it relies on. The verdict, the rain
+  alert, the clear-night alert and the planner stay with Open-Meteo.
 </p>
 
 <h3>The rain alert</h3>
@@ -2259,6 +2316,20 @@
   there to stop you leaving a telescope out overnight when rain was always coming, not to react
   to weather already overhead.</p>
 </div>
+
+<h3>The clear-night alert</h3>
+
+<p>
+  The other way round: once a day, at noon unless you choose another time, the program reads
+  tonight's forecast for your home site and every site where one of your own rigs lives, and
+  when enough of the dark looks clear (75
+  percent out of the box) and no rain is likely, it tells you on this PC and on your phone, with
+  the clear hours, the longest clear stretch and the moon. Tapping it opens the Weather page. An
+  hour counts as clear exactly as it does on the Weather page. If the PC is off at that time,
+  the forecast is read when AstroTracker starts, as long as it is still before dark. It is told
+  once a night, and it is set under Settings › Sky and weather › Forecast, rain and clear
+  nights. Like the rest of the page, it is only as good as the forecast.
+</p>
 
 <h3>The night arc, and multiple sites</h3>
 
@@ -2300,7 +2371,7 @@
   The current seeing estimate, in arc-seconds and as a word, derived from the stars in the subs
   landing right now. <em>Seeing, guessed from your own stars</em> explains how. It also appears on the Imaging page, on each rig
   card, in past sessions and in the morning summary, because "how good was the sky" is the
-  question you ask about a night afterwards as often as during.
+  question you ask about a night afterward as often as during.
 </p>
 </section>
 
@@ -2316,17 +2387,18 @@
 <p>
   The Planning page sits between Weather and Active. It is made of panels, and <b>Arrange</b>
   puts them in the order you want and hides the ones you do not use. The layout is kept in the
-  program, so the PC and the phone show the same page. Above them, <b>Find a target</b> opens any
-  catalogue object's details by name, and <b>+ Plan a target</b> creates a planning project from a
+  program, so the PC and the phone show the same page. Across the top, <b>Find a target</b> opens
+  any catalog object's details by name, or a whole constellation (below), and at its right are
+  the night, <b>Arrange</b> and <b>+ Plan a target</b>, which creates a planning project from a
   name it looks up, an optional size and goal, the rig, and a framing preview.
 </p>
 
-<h3>Catalogues, downloaded once</h3>
+<h3>Catalogs, downloaded once</h3>
 
 <p>
-  Planning works from the standard lists of deep-sky objects: OpenNGC (the NGC and IC catalogues
-  and Messier's list) and the Sharpless, LBN, LDN, van den Bergh and Barnard catalogues from the
-  astronomical data centre in Strasbourg. The first time, press <b>Download catalogues</b>; it
+  Planning works from the standard lists of deep-sky objects: OpenNGC (the NGC and IC catalogs
+  and Messier's list) and the Sharpless, LBN, LDN, van den Bergh and Barnard catalogs from the
+  astronomical data center in Strasbourg. The first time, press <b>Download catalogs</b>; it
   takes under a minute and never needs repeating. They are fetched onto your computer rather
   than shipped inside the program, because their publishers keep the say over redistributing
   them.
@@ -2336,12 +2408,27 @@
 
 <p>
   How many hours of real darkness tonight has, where the moon is, and what that means: a night
-  for broadband (colour, galaxies), for narrowband (emission nebulae through hydrogen-alpha,
-  oxygen and sulphur filters), or for a mixture. Below it are five weeks of nights, each showing
+  for broadband (color, galaxies), for narrowband (emission nebulae through hydrogen-alpha,
+  oxygen and sulfur filters), or for a mixture. Below it are five weeks of nights, each showing
   how much of its darkness is free of the moon. Pick any of them, or any date in the
   <b>Night</b> box at the top of the page, and the rest of the page plans that night instead, except
   <b>Tonight's chart</b>, which always shows tonight, and <b>Last call</b>, which weighs the whole
   season; <b>Back to tonight</b> returns.
+</p>
+
+<h3>The moon near your targets</h3>
+
+<p>
+  A bright moon close to a target washes a gradient across the frame. <b>The moon near your
+  targets</b> lists, for the coming nights, each planning or acquiring project the moon passes
+  close to, counted only while the target is up in the dark with the moon above the horizon, and
+  the same nights are marked on the moon calendar. Each night is a chip saying how close: near
+  enough for some gradient, a strong one, or the moon crossing the frame itself; a click opens a
+  chart of where the moon goes past the target that night, with its times, its size and phase,
+  your frame, and the distances at which a gradient begins. Tonight's list also gives each target
+  the moon's closest distance while the target is up in the dark. The distances come from
+  measured gradients and are wider for broadband filters and a fuller moon; they are a guide to
+  plan by.
 </p>
 
 <h3>Will you finish in time?</h3>
@@ -2376,11 +2463,11 @@
 </p>
 
 <p>
-  Above the telescopes, <b>From</b> has a switch for each catalogue the targets are drawn from:
+  Above the telescopes, <b>From</b> has a switch for each catalog the targets are drawn from:
   Messier, Caldwell, Herschel 400, Sharpless, van den Bergh, Barnard, LBN, LDN, NGC and IC. Press one
   to leave its targets out for every telescope, and again to bring them back; the lists are
   worked out again a moment later. Someone who never shoots dark nebulae switches Barnard off
-  once instead of dismissing its objects one at a time. A target that two catalogues list (every
+  once instead of dismissing its objects one at a time. A target that two catalogs list (every
   Messier object is also an NGC or IC object) stays while either is switched on, under the name
   of the one that is. The choice is kept in the program, so the phone shows the same. LDN, Lynds'
   1,787 dark clouds, starts switched off, so that they do not fill every wide-field telescope's
@@ -2393,7 +2480,7 @@
   Finished is not always finished. <b>Revisit later</b> on a project marks it to come back to,
   with the filters you want to add — hydrogen-alpha for a galaxy, say — and a note. Those
   projects are listed first here, with whether the target is in season, when it returns if not,
-  and how the moon suits each filter you picked, so a bright moon that rules out colour can still
+  and how the moon suits each filter you picked, so a bright moon that rules out color can still
   say "Ha good". Below them the page suggests finished projects with under six hours whose target
   is back in the sky.
 </p>
@@ -2401,15 +2488,30 @@
 <h3>Checklists, and each target's details</h3>
 
 <p>
-  The <b>Catalogues</b> panel holds the checklists — Messier, Caldwell, the Herschel 400,
-  Sharpless, van den Bergh, Barnard, LBN, LDN, NGC and IC — ticked from where your frames actually
+  The <b>Catalogs</b> panel holds the checklists — Messier, Caldwell, the Herschel 400,
+  Sharpless, van den Bergh, Barnard, LBN, LDN, NGC and IC — checked off from where your frames actually
   pointed rather than from what your folders are called. A galaxy caught in the corner of another
   target's frame counts, and so does data from friends' telescopes; a solid tile was a project's
   target, a dashed one was caught in another frame. Click any object for its details: when it is
   up, how it fits each telescope, which of your subs caught it, and an <b>AstroBin</b> link that
   opens other people's photographs of it in your browser. There you can also <b>Plan it</b>, star
-  it as a <b>Favourite</b> (favourites are listed under <b>Last call</b> with their season), or
-  overrule the tick with <b>Count it as imaged</b> or <b>Doesn't count</b>.
+  it as a <b>Favorite</b> (favorites are listed under <b>Last call</b> with their season), or
+  overrule the check mark with <b>Count it as imaged</b> or <b>Doesn't count</b>. A small map
+  shows the constellation the target lives in, with the target ringed, and opens the whole
+  constellation.
+</p>
+
+<h3>Constellations</h3>
+
+<p>
+  Type a constellation into <b>Find a target</b>, by its name, its three-letter abbreviation or
+  its Latin genitive (Orion, Ori or Orionis), and the page shows its targets beside a map of it:
+  the constellation's border, its stars, its figure (the traditional shape, such as Orion's belt
+  or Cassiopeia's W, in AstroTracker's own drawing), and the targets at their real size, filled
+  where you have imaged them. The list beside it gives each target when it is up tonight, which of
+  your rigs frame it, and whether you have imaged it; pointing at one lights it on the map. The
+  map zooms with + and − in its corner, and can then be dragged about. The borders are the
+  official ones of the International Astronomical Union.
 </p>
 </section>
 
@@ -2444,7 +2546,7 @@
   The method rests on an observation that is counter-intuitive until you have seen it: at a
   light-polluted site, <b>clouds are brighter than the sky</b>. They reflect the town back down.
   So the detector builds a reference of what a clear sky looks like from the last hour of frames
-  — anything that stays put, such as the mount, houses and a neighbour's lamp, cancels out — and
+  — anything that stays put, such as the mount, houses and a neighbor's lamp, cancels out — and
   anything that lights up against that reference is cloud. Cover is the fraction of sky lit that
   way; haze is then measured from the density of stars still visible in the parts that remain
   clear. Moonlight, twilight and the camera adjusting its own picture brighten the sky too, but
@@ -2473,7 +2575,7 @@
 <p>
   It works it out from the sky itself. The stars rotate about the celestial pole, and the
   direction of that rotation between frames is something only the sky can tell you; it settles
-  which way up the image is. Then the bright-star catalogue pins down the exact geometry. This
+  which way up the image is. Then the bright-star catalog pins down the exact geometry. This
   takes about forty minutes of a clear night, and is redone from scratch on a clear night about
   once a week, because nothing about the mounting is assumed. If you move or replace the camera,
   <b>Forget</b> under Settings › Sky and weather clears the old answer until the next clear night,
@@ -2487,7 +2589,7 @@
 
 <p>
   Once north is known, compass letters are drawn on the picture with a ring on Polaris, and the
-  cloud map beside it (dark for clear sky, light for cloud, grey where there is no sky) is drawn
+  cloud map beside it (dark for clear sky, light for cloud, gray where there is no sky) is drawn
   as the sky looks when you stand under it and look up — north at the top, east on the
   <em>left</em>, which is the opposite of a map of the ground and catches everyone out once.
   Until then, directions follow the picture, and Review cannot say how much cloud lay over a
@@ -2505,8 +2607,8 @@
   <p style="margin-top:6pt">Similarly, where the camera software writes both a display JPEG and a
   raw FITS frame, the FITS is what gets measured. The JPEG is re-stretched by the camera software
   as the scene changes — a yard light going out is enough — and one such re-stretch was once read
-  as an overcast sky. The page still <em>shows</em> you the JPEG, which is in colour, unless
-  <b>Show</b> in Settings asks for the raw frame: it is grey, and it usually arrives first.</p>
+  as an overcast sky. The page still <em>shows</em> you the JPEG, which is in color, unless
+  <b>Show</b> in Settings asks for the raw frame: it is gray, and it usually arrives first.</p>
 </div>
 
 <h3>What the cloud reading is used for</h3>
@@ -2539,13 +2641,13 @@
   own reading; the button therefore needs <b>Read cloud cover from the camera during
   darkness</b> (Settings › Sky and weather, on by default). It opens on the most recent night,
   and a <b>Night</b> list at the top offers the others still available, up to about two weeks
-  back. It plays the kind of picture Settings shows: the camera's colour JPEGs, or its raw
-  frames in grey; a camera that saves only raw frames plays in grey either way.
+  back. It plays the kind of picture Settings shows: the camera's color JPEGs, or its raw
+  frames in gray; a camera that saves only raw frames plays in gray either way.
 </p>
 
 <p>
   Above the scrubber — the slider you drag through the night — the night's cloud reading is drawn
-  as a line on the same time scale, labelled "cloud cover above, time below", so a bank of cloud
+  as a line on the same time scale, labeled "cloud cover above, time below", so a bank of cloud
   is easy to find and drag straight to. The frame on screen shows its time and its percentage of
   cloud.
 </p>
@@ -2555,7 +2657,7 @@
   <tr><td class="term">▶ Play / ❚❚ Pause</td><td>Starts and stops the sequence; the Space bar does the same.</td></tr>
   <tr><td class="term">◀ ▶</td><td>One frame back or forward; so do the arrow keys.</td></tr>
   <tr><td class="term">10/s 20/s 30/s</td><td>How many frames a second.</td></tr>
-  <tr><td class="term">all <em>N</em> frames</td><td>A quick play shows an even sample of no more than 300 frames. On a night with more than that, this tick box appears and loads every one.</td></tr>
+  <tr><td class="term">all <em>N</em> frames</td><td>A quick play shows an even sample of no more than 300 frames. On a night with more than that, this checkbox appears and loads every one.</td></tr>
 </table>
 
 <p>
@@ -2565,9 +2667,9 @@
 
 <p>
   The program keeps each sampled picture on disk as the night goes, up to eight nights of about
-  50 MB each, so the morning's play starts straight away. An older night is read from the
+  50 MB each, so the morning's play starts right away. An older night is read from the
   camera's archive the first time you play it, which is slower — a progress bar shows how far it
-  has got — and is kept after that.
+  has gotten — and is kept after that.
 </p>
 
 <div class="warn">
@@ -2615,13 +2717,13 @@
   <tr><td class="term">FWHM</td><td>How wide the stars are — sharpness. Rises with bad seeing or bad focus.</td></tr>
   <tr><td class="term">HFR</td><td>A second sharpness measure, less sensitive to the exact star profile.</td></tr>
   <tr><td class="term">Eccentricity</td><td>How oval the stars are. Round is good; oval means tracking error, wind, or optical tilt.</td></tr>
-  <tr><td class="term">Background</td><td>How bright the sky was. Rises with moonlight, cloud lit from below, or a neighbour's light.</td></tr>
+  <tr><td class="term">Background</td><td>How bright the sky was. Rises with moonlight, cloud lit from below, or a neighbor's light.</td></tr>
   <tr><td class="term">Noise</td><td>The random fizz on top of the sky. Shown for reference, and one of the things the cloud likelihood weighs.</td></tr>
   <tr><td class="term">Gradient</td><td>How uneven the background is across the frame. A ramp means light coming in from one side.</td></tr>
   <tr><td class="term">Altitude</td><td>How high the target stood when the sub was taken. Low down, the sky is brighter and the stars fewer with no cloud at all.</td></tr>
   <tr><td class="term">Star glow</td><td>Light spread around the brightest stars by thin cloud, as a multiple of clear sky. Explained below.</td></tr>
   <tr><td class="term">Sky change</td><td>How much the background moved against the subs either side of it. Explained below.</td></tr>
-  <tr><td class="term">Cloud likely</td><td>A trained model's estimate, in per cent, of how likely the sub is cloudy. Explained below.</td></tr>
+  <tr><td class="term">Cloud likely</td><td>A trained model's estimate, in percent, of how likely the sub is cloudy. Explained below.</td></tr>
   <tr><td class="term">Score</td><td>A single combined number, so a list can be sorted worst-first.</td></tr>
 </table>
 
@@ -2648,7 +2750,7 @@
   Absolute thresholds are useless here. A star size of 4.5 pixels is excellent on one telescope
   and poor on another, and the same telescope varies by night. So each sub is compared against
   the <em>median of its own session</em> — the same target, same filter, same night — and flagged
-  when it stands out from its neighbours.
+  when it stands out from its neighbors.
 </p>
 
 <p>
@@ -2717,7 +2819,7 @@
   There is no chip and no fixed level that counts as bad, because what is normal depends on how
   you shoot, above all on how long a filter wheel leaves between two subs of the same filter.
   Sort by <b>Sky change, largest first</b> and look at the top of the list. It reads <b>no
-  neighbour</b> when no sub in that filter was taken within half an hour either side, and
+  neighbor</b> when no sub in that filter was taken within half an hour either side, and
   <b>re-measure</b> on a sub measured by an older version. It is a different thing from the
   <b>Sky</b> view described below, which shows you the background as a picture.
 </p>
@@ -2725,14 +2827,14 @@
 <h4>Cloud likely</h4>
 
 <p>
-  <b>Cloud likely</b> is a trained model's estimate, in per cent, of how likely the sub is
+  <b>Cloud likely</b> is a trained model's estimate, in percent, of how likely the sub is
   cloudy. It weighs the measurements together, star glow and sky change included, each against
-  the rest of the night, the project's other nights and the neighbouring subs, and it allows for
+  the rest of the night, the project's other nights and the neighboring subs, and it allows for
   where the target, the moon and the sun stood (seen from the rig's own site), so a bright sky low
   down or near twilight is not called cloud. It catches thick cloud too, where the stars and their
   glow simply vanish. From 50% the card shows a chip, <b>cloud 64%</b>, in amber, red from 90%,
   and the sort <b>Cloud likely first</b> brings the doubtful subs to the top. Subs measured by an
-  older version get a likelihood straight away; the star glow and sky change it also uses arrive
+  older version get a likelihood right away; the star glow and sky change it also uses arrive
   after a re-measure.
 </p>
 
@@ -2761,13 +2863,21 @@
   mark; the altitude limit does not.
 </p>
 
+<p>
+  Each card also names the moon after the time and filter: how far it stood from where the sub
+  pointed and how much of it was lit, <b>☾ 38° 95%</b>, or <b>☾ down</b>; the <b>Moon</b> row
+  adds how high it was. Amber means the moon was near enough to lay a gradient across the frame
+  in that filter, red close enough for a strong one (a narrowband filter minds it far less than
+  a broadband one). A heavy gradient on such a sub may be the moon rather than cloud.
+</p>
+
 <h3>Grading</h3>
 
 <p>
   You grade a sub good or bad, and a bad one can be given a reason: <b>clouds</b>, <b>trailing</b>,
   <b>focus</b>, <b>airplane / satellite</b> (a bright line drawn across the frame), or
   <b>other</b>. A sub can carry more than one, since a frame can be trailed, out of focus and
-  crossed by an aeroplane all at once. In the detail pane each reason is a button, lit when the
+  crossed by an airplane all at once. In the detail pane each reason is a button, lit when the
   sub has that reason; clicking it adds the reason or takes it off. The thumbnail shows the first
   reason and how many more (<b>✕ trailing +2</b>; hover for the full list), and the project page's
   sub list reads <b>bad · trailing, focus</b>.
@@ -2830,11 +2940,11 @@
 </table>
 
 <p>
-  Pick a level (Cautious to begin with), tick <b>also move them with my rejected subs</b> if you
+  Pick a level (Cautious to begin with), check <b>also move them with my rejected subs</b> if you
   want them moved as well
   (not available in read-only mode), and press <b>Reject N as clouds</b>, which asks once more.
   Those subs become rejected as clouds, and their cards say <b>· auto</b>. A sub you grade by
-  hand afterwards is your grade again. <b>Undo auto grades (N)</b> clears every grade the model
+  hand afterward is your grade again. <b>Undo auto grades (N)</b> clears every grade the model
   gave in the project; files it already moved stay where they are until you undo that move on the
   Organize page.
 </p>
@@ -2923,7 +3033,7 @@
 
 <p>
   <b>Move rejected subs (N)</b> at the top of the Review page (<b>Move N bad frames</b> on the
-  project page) moves them out in one undoable batch; in read-only mode it is greyed out. If you
+  project page) moves them out in one undoable batch; in read-only mode it is grayed out. If you
   set a rejected-subs folder they land in
   <code>&lt;folder&gt;\&lt;rig&gt;\&lt;project&gt;\&lt;night&gt;\</code>, so rejects of the same name from
   different nights never collide; without one they go to a <code>bad</code> folder beside their
@@ -2972,7 +3082,7 @@
   <dt>Darks and bias in project folders</dt>
   <dd>Dark and bias frames saved inside a project folder, to be filed into your Calibration
   library folder under the rig's name and their settings, such as
-  <code>MyScope\Darks_300s_100g_50o_-10C</code>. Shown only when you tick <b>Include darks and
+  <code>MyScope\Darks_300s_100g_50o_-10C</code>. Shown only when you check <b>Include darks and
   bias found in project folders</b>, and only if you have a folder with the Calibration
   role.</dd>
   <dt>Two targets in one folder</dt>
@@ -2987,7 +3097,7 @@
   Night folders are kept under the folder you choose, and the folder is checked before
   anything moves. A move that cannot be made says why; when a file of the same name is already
   at the destination, the two can be compared, to see whether it is a copy, a different sub, or
-  one you already moved by hand. A project's files are listed one click away. You tick the
+  one you already moved by hand. A project's files are listed one click away. You check the
   projects you want. Nothing whatever happens until you confirm.
 </p>
 
@@ -3006,6 +3116,9 @@
   in the middle of a batch (the PC restarts, the power fails), the next start settles the batch
   by what it finds on disk, and its Undo is there. Quit lets the file being moved finish first,
   and an update or a restore waits until the batch is done.</li>
+  <li>While a batch moves, or is being undone, a bar across the top of every page shows how far
+  it has gotten, and its <b>Show</b> button opens the batch, so a large move between drives is
+  never a silent wait.</li>
   <li>A move outside your library roots is <b>refused</b> — the program will not write to a
   destination it does not manage.</li>
   <li><b>Read-only mode: never move files</b>, under Settings › Library › Safety, switches all of it
@@ -3015,9 +3128,9 @@
 <h3>Archive finished projects</h3>
 
 <p>
-  Completed projects whose files still sit on a working drive, one tile per project grouped by
+  Complete and Canceled projects whose files still sit on a working drive, one tile per project grouped by
   rig, each with the destination it would go to in your archive beside it, which you can
-  change. Tick, confirm, and the lights and flats move together, night
+  change. Check, confirm, and the lights and flats move together, night
   folders and all, as one undoable batch, each file in a <code>Lights</code> or
   <code>Flats</code> folder below its Night folder. Darks stay in the dark library where they
   belong. It needs a library folder with the Archive role; until you add one under Settings › Library,
@@ -3042,7 +3155,7 @@
   projects, and pictures in the project's own folders. Folders move whole, and only when nothing
   of another target's is in them; a picture kept elsewhere, or a folder several targets share,
   stays where it is. WBPP's calibrated and registered subs can make processing many times the size
-  of the subs themselves, so each project has a <b>Take its processing along</b> tick box; untick
+  of the subs themselves, so each project has a <b>Take its processing along</b> checkbox; uncheck
   it to leave the processing where it is this time. A project's panel shows what moves where,
   what is set aside first, what stays and why, and how long it will take. A batch that would not fit on the
   archive's drive is refused before anything moves.
@@ -3054,7 +3167,9 @@
   layout, where <b>Learn from my archive</b> reads the pattern off the projects already there,
   so nothing about your folder structure is assumed. The year used is that of the project's last
   night, so a project spanning New Year stays in one folder. Each destination can be changed with
-  <b>Edit</b> before you confirm, and <b>Reset</b> puts back the proposal.
+  <b>Edit</b> before you confirm, and <b>Reset</b> puts back the proposal. A project whose subs
+  were saved straight into the rig's own folder, with no folder per target, is filed under its
+  target, not under the rig's name twice.
 </p>
 
 <h3>Move history</h3>
@@ -3079,13 +3194,13 @@
 
 <p>
   The same capture — same camera, same exposure, same timestamp — indexed in more than one place.
-  This happens through years of backups, half-finished reorganisations and copies made "just in
+  This happens through years of backups, half-finished reorganizations and copies made "just in
   case". The page groups them by folder pair, so you see the shape of the problem: "these 820
   captures exist in both of these two folders."
 </p>
 
 <p>
-  <b>AstroTracker never deletes anything.</b> It shows you the copies, with file sizes, and a
+  <b>AstroTracker never deletes a duplicate.</b> It shows you the copies, with file sizes, and a
   <b>Compare pictures</b> button that puts their thumbnails side by side so you can confirm they
   really are the same capture; a group whose copies differ in size is marked <b>sizes differ</b>,
   which is worth a closer look before you delete either. A Show button opens the folder. The
@@ -3141,7 +3256,9 @@
   for a sub graded bad, with your own hours and those taken with friends' rigs apart. Then how
   many files the program has indexed, with how many of them were set aside as processed files,
   masters or copies. <b>Copies</b> counts the files that repeat a sub already in the library (the
-  same camera, start time, exposure and kind of frame) and the room they take; click it for
+  same camera, start time, exposure and kind of frame, and for a flat the same file name and
+  filter too, since some capture programs give a whole run of flats one start time) and the room
+  they take; click it for
   <b>Tidy my library</b>, which sets aside those it safely can and says why it leaves the
   others. Last, how many lights and flats belong to no project, the ones it could not place,
   which the survey lists with the reason. Darks and bias are not among them: they belong to the
@@ -3175,7 +3292,7 @@
 <h3>When a drive is unplugged</h3>
 
 <p>
-  Nothing needs switching off. The folder's dot turns red and its Scan button is greyed out.
+  Nothing needs switching off. The folder's dot turns red and its Scan button is grayed out.
   Scheduled rescans pass it by, and <b>Scan all</b> skips it without touching anything. Its
   files stay in the index, grades and all, and everything carries on once the drive is back:
   its live watch starts again by itself, and until it does the folder is rescanned every two
@@ -3231,7 +3348,7 @@
   <b>Regroup projects</b> checks every sub's project against the grouping rules, for when the
   rules have changed. A sub moves only when the rules clearly place it in another project: one
   that still fits its project by name or pointing, or shares a folder with subs that do, stays
-  where it is. Subs you placed or merged stay where you put them, finished and cancelled projects
+  where it is. Subs you placed or merged stay where you put them, finished and canceled projects
   stay as they are, and no project with notes, goals, a final picture, a measurement or a
   <b>Revisit later</b> mark is deleted. It asks first, says how many subs it moved, and cannot run
   while a scan is running.
@@ -3283,8 +3400,8 @@
 </table>
 
 <p>
-  A suggestion only ever moves a project forward, never touches a postponed or cancelled one,
-  and changes nothing until you tick it and press <b>Accept</b>. The ones that would change
+  A suggestion only ever moves a project forward, never touches a postponed or canceled one,
+  and changes nothing until you check it and press <b>Accept</b>. The ones that would change
   something come first. Hover over what was found to see where each sign is and how it was
   placed.
 </p>
@@ -3357,12 +3474,12 @@
 
 <p>
   The finished projects already in the Archive folder are filed the same way (<b>The archive
-  too</b>, ticked by default), as renames on the archive's own drive. A project that is alone in a
+  too</b>, checked by default), as renames on the archive's own drive. A project that is alone in a
   folder where your naming puts projects keeps that folder, whatever it is called, and the year it
   sits under; nothing leaves the archive, so a sub marked bad there goes to a Rejected folder
   inside its project. Two Night folders of the same name holding different nights are kept apart,
   one of them under its date. A project shot with two rigs gets a folder under each rig, with
-  that rig's lights and flats in it. Untick the box to leave the archive exactly as it is.
+  that rig's lights and flats in it. Uncheck the box to leave the archive exactly as it is.
 </p>
 
 <p>
@@ -3384,7 +3501,7 @@
   copied, read back and compared before its original is set aside. Before each project it checks
   the room on the drives again, and a drive or network share that is not there is waited for.
   The PC stays awake, and while the run goes on nothing else moves files or installs an update; a
-  banner at the top of every page shows how far it has got.
+  banner at the top of every page shows how far it has gotten.
 </p>
 
 <p>
@@ -3418,16 +3535,24 @@
   to type: every name the <code>FILTER</code> header has carried on the rig's frames is read
   through a built-in table, so "Lum" counts as L and "H-alpha" as Ha. <b>Show filter names</b>
   lists them, each with a <b>Shown as</b> name you can correct and, for a narrowband filter, a
-  <b>Bandpass</b> in nanometres; <b>Save filter names</b> stores both. A corrected name applies to
+  <b>Bandpass</b> in nanometers; <b>Save filter names</b> stores both. A corrected name applies to
   every frame of the rig, old and new, and its per-filter totals follow. This drives all the
   moonlight advice; a narrowband filter with no width entered counts as 6 nm.</li>
   <li><b>Which site</b> it observes from, which settles its darkness times, forecast and time
-  zone.</li>
+  zone. Most capture programs write the place into every sub, so when a rig's subs on three
+  nights in a row, the last of them in the past month, were taken more than 100 km (about 60
+  miles) from the site it is set to, an alert and the rig's row say so and offer the site that
+  is there, or to add the place as a new site, or to keep the one it has. It never changes the
+  site by itself, since a capture program can have the wrong place typed in too.</li>
   <li><b>The folder its projects are filed under</b> (<b>Folder for its files</b>), which is where
   Tidy my library and Organize put them; left blank, the box shows the folder that will be used.
-  The <b>Folder names</b> beside it are only how the rig's files are recognised on disk.</li>
-  <li><b>Where its log files are</b> (<b>Log folder</b>), so guiding and sequence events can be
-  read.</li>
+  The <b>Folder names</b> beside it are only how the rig's files are recognized on disk.</li>
+  <li><b>Where its log files come from</b>, so guiding and sequence events can be read: <b>Another
+  PC runs it, and its logs arrive in a folder</b> (the <b>Log folder</b>), or <b>This PC runs it
+  too</b>, when the telescope is run from the PC AstroTracker is on and PHD2's, SGP's and
+  N.I.N.A.'s logs are read right where those programs keep them. A rig marked so also has its
+  capture program's address filled in once the program answers on this PC; Allow control stays
+  off until you switch it on.</li>
   <li><b>Its capture PC's address</b> (<b>Capture program API</b>, SGP's or N.I.N.A.'s), for live camera, focuser and mount
   state on the Imaging page, and whether <b>Allow control</b> lets the program send it
   commands.</li>
@@ -3467,7 +3592,8 @@
   capture PC's page has a button for that, <b>Let my main PC through</b>: Windows asks for
   permission and adds a rule for that one port and your main PC's address only, since the
   capture program's interface has no password. Your main PC then fills in the rig's address by
-  itself once it can reach it.</li>
+  itself once it can reach it, and if the capture PC later comes back at another network
+  address, it follows it and tells you so.</li>
   <li><b>Windows Update kept away at night.</b> Windows restarts a PC when it decides to, and a
   capture PC restarted in the night ends its sequence. The capture PC's page has a switch,
   <b>Keep Windows Update from restarting this PC during a night</b>: Windows asks for
@@ -3477,14 +3603,17 @@
   when a restart is waiting.</li>
   <li><b>Its sequence, and starting every rig at once.</b> The capture PC's page chooses the
   SGP sequence file (starting from the one SGP last opened); a rig on N.I.N.A. starts the
-  sequence loaded in N.I.N.A., its gear connected first. The Imaging card shows how
-  far each target has got. <b>Start all</b> on the Imaging page starts every ready rig's
+  sequence loaded in N.I.N.A., its gear connected first, and its start instructions (cooling,
+  unparking) run again as SGP's do. A N.I.N.A. sequence that ran to its end the night before is
+  taken up where it stopped, each target with frames left and its counts kept, rather than asking
+  for it to be loaded again. The Imaging card shows how
+  far each target has gotten. <b>Start all</b> on the Imaging page starts every ready rig's
   sequence, half a minute apart; <b>Arm for dark</b> starts the rigs you pick when it gets
   dark, but only once you confirm the push sent half an hour before, or, chosen as <b>When
   the sky clears</b>, once the all-sky camera has seen an open sky for a while and no rain is
   forecast, without asking (a push first gives five minutes to cancel); <b>Stop &amp; park
   all</b>, pressed and held for two seconds, aborts every rig's frame and parks its mount
-  (a N.I.N.A. rig's sequence is stopped first, and a later start centres and guides it again).
+  (a N.I.N.A. rig's sequence is stopped first, and a later start centers and guides it again).
   These sit in a bar that stays at the top of the Imaging page, above a table of the rigs
   with each one's sequence, what it is doing and its own Start and Park; the rig cards are
   below it as before. Your paired phone can do all of it.</li>
@@ -3493,13 +3622,13 @@
   <li><b>A calibration folder</b>, if the rig keeps its own — see <em>Calibration: darks, bias
   and flats</em>.</li>
   <li><b>Retired</b> or <b>owned by someone else</b>, which quiet it down as described in
-  <em>Recognising your telescopes without being told</em>.</li>
+  <em>Recognizing your telescopes without being told</em>.</li>
 </ul>
 
 <p>
   At the foot of each rig, <b>Confirm</b> (<b>Save</b> once it is confirmed) stores your changes.
   <b>Delete</b>, <b>Merge into…</b>, <b>Split by folder…</b> and the <b>Ignored
-  configurations</b> list below the rigs are described in <em>Recognising your telescopes
+  configurations</b> list below the rigs are described in <em>Recognizing your telescopes
   without being told</em>.
 </p>
 
@@ -3548,7 +3677,7 @@
   combinations they form means the history stays coherent when you rearrange. Editing a number
   here updates every rig that uses it, and a reducer or Barlow is a second optic entry at its own
   focal length, since the focal length is what the headers carry. The cameras entered here are
-  also the camera bodies the dark library is organised by.
+  also the camera bodies the dark library is organized by.
 </p>
 </section>
 
@@ -3563,7 +3692,7 @@
 <h3>Dark runs</h3>
 
 <p>
-  Darks are organised by <b>camera body</b> first, then by <b>run</b> — one folder shot on one
+  Darks are organized by <b>camera body</b> first, then by <b>run</b> — one folder shot on one
   night. The <b>Dark and bias library</b> at the foot of Settings › Library lists each run's sets,
   dates and frame counts. A light frame matches darks from its own rig's camera with the same
   exposure, gain, offset and binning, a temperature within 2 °C and shot within a year of the
@@ -3660,6 +3789,8 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <li>Files whose headers cannot be read, per library folder: still being written, or not
   FITS.</li>
   <li>Postponed projects whose target is back in season.</li>
+  <li>A rig whose latest nights' subs were taken far from the site it is set to, with the site
+  that is there, a way to add the place as a site, or <b>Keep</b> (<em>Rigs</em>).</li>
 </ul>
 
 <p>
@@ -3673,11 +3804,11 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <p>
   A rig the scan discovers arrives unconfirmed, with a <b>Rig</b> alert, "New rig detected",
   under the name the program made up for it: give it a proper name, say whether its camera is mono
-  or colour, and press <b>Confirm</b> under Settings › Equipment › Rigs. One created from fewer than ten lights
+  or color, and press <b>Confirm</b> under Settings › Equipment › Rigs. One created from fewer than ten lights
   (Settings › Equipment › Rig review) gets a <b>Rig review</b> alert instead, because that is far more often a
   camera setting changed by mistake for part of a night, such as a cropped readout, than a new
   telescope. The alert names the existing rig it resembles, if there is one. Confirm the rig if
-  it is real; otherwise <b>Merge into…</b> or <b>Delete</b> it, as <em>Recognising your
+  it is real; otherwise <b>Merge into…</b> or <b>Delete</b> it, as <em>Recognizing your
   telescopes without being told</em> describes. Nothing on disk is touched either way.
 </p>
 
@@ -3688,8 +3819,8 @@ they disappear on their own when the situation is fixed. They cover:</p>
   hydrogen-alpha filter can arrive as "Ha", "H-alpha" or "Ha 3nm"; common spellings like these
   already count as one filter. A header value that matches none of the standard names — L, R, G,
   B, Ha, OIII, SII, and None for no filter — raises a <b>Filter name</b> alert with the number of
-  frames carrying it. Set what it should be shown as under <b>Show filter names</b> on the Rigs
-  page (see <em>Rigs</em>). A filter with no standard equivalent, such as a dual-band filter, can
+  frames carrying it. Set what it should be shown as under <b>Show filter names</b> on the rig
+  under Settings › Equipment › Rigs (see <em>Rigs</em>). A filter with no standard equivalent, such as a dual-band filter, can
   keep its own name; dismiss its alert.
 </p>
 
@@ -3707,7 +3838,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   missing-flat and gain-or-offset drift alerts about nights before it, which is how you adopt the
   program mid-library without drowning in complaints about 2019. Missing-dark alerts belong to a
   project rather than a night, so the date leaves them alone. Missing flats, missing darks and
-  drift stop being raised once a project is marked complete or cancelled, and a rig that belongs
+  drift stop being raised once a project is marked complete or canceled, and a rig that belongs
   to someone else, or has been retired, raises no calibration or drift alerts at all.
 </p>
 </section>
@@ -3717,15 +3848,17 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <h2>Finished, and the campaign view</h2>
 
 <p>
-  <b>Finished</b> lists completed and cancelled projects, grouped by telescope: a card per rig
+  <b>Finished</b> lists completed and canceled projects, grouped by telescope: a card per rig
   with its hours and projects, your own rigs first, then each friend's, with retired rigs at the
-  end of each group. Pick one to see its projects, newest first, with a box to filter by target.
-  Cancelled ones are labelled as such, so a target you gave up on stays visible as a record of what was tried
-  rather than vanishing.
+  end of each group. <b>Arrange rigs</b> puts the cards in your own order, the same as on Active.
+  Pick one to see its projects, newest first, with a box to filter by target; finished projects
+  with no rig at all have an <b>Unknown rig</b> card of their own. Canceled ones are labeled as
+  such, so a target you gave up on stays visible as a record of what was tried rather than
+  vanishing.
 </p>
 
 <p>
-  Five tiles sit above the cards: how many projects are finished (with how many were cancelled,
+  Five tiles sit above the cards: how many projects are finished (with how many were canceled,
   and how many were last imaged this year), the integration they hold (counted as on the Active
   page), the rigs they were taken with, how many of your completed projects have a final picture, and how many finished projects
   still have files on a working drive, with their size; that tile leads to Organize, where they
@@ -3739,6 +3872,28 @@ they disappear on their own when the situation is fixed. They cover:</p>
   completed projects without a final picture and with one, and each opens the project at its
   picture, so the ones still missing a picture are easy to find. A tile marked ↗ takes you to
   the page where its number is acted on.
+</p>
+
+<h3>Finding a target you have shot before</h3>
+
+<p>
+  The search box at the top of the page answers "what have I got on this target?", which matters
+  every time a target comes back into season. Type a name or a designation (NGC 2264, Christmas
+  Tree, M 42) and it finds every project of that target, by where its frames pointed as well as
+  by what the project is called, so a project named for its neighbor, or misspelled, is found
+  too; each is marked as aimed at the target, framing it, or catching part of it. The results
+  show where each project framed the target on the sky, its hours year by year, every night's
+  camera angle and the angles you have never tried, then a card for each project with its final
+  picture. Names are looked up in the downloaded catalogs; when they are not all downloaded, the
+  search says so and links to Settings › This PC › Target catalogs.
+</p>
+
+<p>
+  Type a constellation instead (Orion, Ori, Orionis) and the results are every finished project
+  whose frames point inside it, grouped by target, with their fields drawn on the
+  constellation's map in a color for each rig, where your hours went, and the targets there
+  still being imaged. A target opens its own results, and a target's results carry a small map
+  of the constellation it lives in, which opens the whole constellation.
 </p>
 
 <p>
@@ -3784,12 +3939,12 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <table class="long">
   <tr><th>Section</th><th>What is in it</th></tr>
   <tr><td class="term" colspan="2"><b>General</b></td></tr>
-  <tr><td class="term">Appearance</td><td><b>Classic</b>, plain dark panels, or <b>Glass</b>: see-through panels with lit edges over a night-blue background, the open page lit in blue. Shown at once and kept on the PC, so every browser and phone gets the same look. Under it, the <b>Loading screen</b>: Cassiopeia, Photon accumulation, Telescope lock or Sky map sweep, which also plays small inside any part of a page still waiting for its answer.</td></tr>
+  <tr><td class="term">Appearance</td><td><b>Look</b>: <b>Glass</b>, see-through panels with lit edges over a night-blue background, the open page lit in blue (a new install's), or <b>Classic</b>, plain dark panels. <b>Layout</b>: <b>Classic</b>, every page a tab across the top, or <b>Console</b>, the pages down the left and tonight down the right of every page (the night, the sky and the rigs), drawn in a window at least 1,280 pixels wide; a narrower window and a phone keep the tabs. <b>Weather page</b>: <b>Hour by hour</b> or <b>Tonight and the week</b> (<em>Weather</em>). <b>Loading screen</b>: Cassiopeia, Photon accumulation, Telescope lock or Sky map sweep, which also plays small inside any part of a page still waiting for its answer. Each is shown at once and kept on the PC, so every browser and phone gets the same.</td></tr>
   <tr><td class="term">Observing sites</td><td>Your home site: name, latitude, longitude, elevation, time zone (blank means this PC's), <b>Altitude limit</b> (30°), <b>Bortle class</b> (6) and horizon. Below it, any other sites, each with its own horizon, time zone and Bortle class. Feeds every sky calculation.</td></tr>
   <tr><td class="term">Capture PCs</td><td>The PCs beside your rigs as each last reported itself (drive space, Windows Update, the programs found), and <b>Connect a capture PC with Syncthing</b>.</td></tr>
   <tr><td class="term">Phone access</td><td><b>Allow phones and other computers on this network</b> (off), an optional second code for Tailscale, and the pairing QR codes with their links (<em>Your phone</em>).</td></tr>
   <tr><td class="term" colspan="2"><b>Equipment</b></td></tr>
-  <tr><td class="term">Rigs</td><td>Every rig, a row each that opens to its editor and its own Save: name, owner, folders, site, optic and camera, log folder, the capture program's address and Allow control, filters, guiding limit, calibration folder and flat rules.</td></tr>
+  <tr><td class="term">Rigs</td><td>Every rig, a row each that opens to its editor and its own Save: name, owner, folders, site, optic and camera, where its logs come from (another PC's folder, or <b>This PC runs it too</b>), the capture program's address and Allow control, filters, guiding limit, calibration folder and flat rules.</td></tr>
   <tr><td class="term">Cameras and optics</td><td>Each camera and telescope entered once and picked from a list on each rig, and <b>Import from my rigs</b>.</td></tr>
   <tr><td class="term">Rig review</td><td>How few lights make a rig the scanner created worth a second look (10).</td></tr>
   <tr><td class="term" colspan="2"><b>Library</b></td></tr>
@@ -3805,7 +3960,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <tr><td class="term">Sub quality</td><td><b>Hide calibration alerts for nights before</b> (a date), the trailing thresholds (eccentricity 0.75, and 0.15 above the session's median), <b>Re-flag measured subs</b>, and <b>Auto-grade on the Review page (test feature)</b>, off by default (see <em>Review — judging your photographs</em>).</td></tr>
   <tr><td class="term">How much more?</td><td><b>Needs more below, SNR</b> (4), <b>Clean from, SNR</b> (6) and <b>Judged per patch of</b> (3 × 3 pixels): where a filter's verdict changes, as <em>Signal, noise, and when a filter is done</em> explains.</td></tr>
   <tr><td class="term" colspan="2"><b>Sky and weather</b></td></tr>
-  <tr><td class="term">Forecast and rain</td><td>The rain warning (on: a 50% chance within 3 hours) and the season reminder (on).</td></tr>
+  <tr><td class="term">Forecast, rain and clear nights</td><td>The rain warning (on: a 50% chance within 3 hours), <b>Tell me when tonight looks clear</b> (on: 75% of the dark clear, read at 12:00) and the season reminder (on).</td></tr>
   <tr><td class="term">All-sky camera</td><td>The all-sky picture folder or URL, reading cloud from it (on), the cloud warning (on, at 60% cover), the all-clear (off, at 15% or less), the sky circle, and where north lies in the all-sky picture.</td></tr>
   <tr><td class="term">Guiding and seeing</td><td>The guiding warning (on): a limit of 1.5″ total RMS, held for 5 minutes.</td></tr>
   <tr><td class="term">Astrospheric</td><td>The forecast preview on your own Astrospheric key: cloud, seeing and transparency under each site's forecast.</td></tr>
@@ -3817,10 +3972,10 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <tr><td class="term">Backups</td><td><b>Back up the database daily</b> (off), the folder, the time (09:00), copies to keep (7), <b>Back up now</b>.</td></tr>
   <tr><td class="term">Updates</td><td><b>Check for updates</b> (on, every 6 hours), automatic installs (off), the channel (stable), <b>Check now</b>.</td></tr>
   <tr><td class="term">Data on this PC</td><td>Where the program keeps its data, how much room the database, thumbnails, sky cache and log take, and <b>Clear thumbnails</b>. Your FITS files are never copied here.</td></tr>
-  <tr><td class="term">Target catalogues</td><td>Downloads the object catalogues the Planning page and its checklists use, or imports an OpenNGC file you downloaded yourself.</td></tr>
+  <tr><td class="term">Target catalogs</td><td>Downloads the object catalogs the Planning page and its checklists use, or imports an OpenNGC file you downloaded yourself.</td></tr>
   <tr><td class="term">Export training data</td><td>Writes your graded subs, the ones the program flagged and a sample of ordinary ones to a folder, as training material for the sub-quality model on another machine. Running it again adds only what is new.</td></tr>
-  <tr><td class="term">Licence</td><td>How many trial nights are left, or who the copy is licensed to; a Buy a licence link and the box to paste a key into; links to the licence agreement, the copyright notice, the privacy statement and the open-source licences.</td></tr>
-  <tr><td class="term">Support</td><td>Saving a problem report to email to the developer, and <b>What's new</b> for the full version history.</td></tr>
+  <tr><td class="term">License</td><td>How many trial nights are left, or who the copy is licensed to; a Buy a license link and the box to paste a key into; links to the license agreement, the copyright notice, the privacy statement and the open-source licenses.</td></tr>
+  <tr><td class="term">Support</td><td>Saving a problem report to email to the developer, and <b>What's new</b> for what each version changed.</td></tr>
 </table>
 
 <p>
@@ -3828,7 +3983,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   staying on screen while the section runs past it; only that section's changes are sent. An
   edit left unsaved is still there when you come back to Settings, until the app is reloaded. The
   look and the loading screen are kept the moment you choose them, and a rig, the other observing
-  sites, the catalogues and the sections with buttons of their own keep their own changes.
+  sites, the catalogs and the sections with buttons of their own keep their own changes.
 </p>
 
 </section>
@@ -3839,7 +3994,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   The last tab along the top of any page. How-to articles, grouped by subject. The first ones
-  are where a new user starts: installing and the first run, and the trial, buying a licence
+  are where a new user starts: installing and the first run, and the trial, buying a license
   and entering its key. Most of the others are for the parts of the setup that involve other
   machines — setting up a capture PC, getting a rig's log files onto this PC (with Syncthing,
   if you like), opening the one network port a rig needs, the all-sky camera, phone access and
@@ -4037,7 +4192,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   That covers the case where you were already imaging. For the other case — sitting up waiting
   for cloud to clear <em>before</em> starting — there is a <b>Notify me when it clears</b> button
   on the Weather page. It does not care whether anything is imaging, it is armed for tonight
-  only, it can be cancelled, and if the sky is already clear it tells you so rather than making
+  only, it can be canceled, and if the sky is already clear it tells you so rather than making
   you wait for nothing.
 </p>
 
@@ -4058,6 +4213,15 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <p>
   While a rig is imaging or the site is dark, one warning when the forecast shows rain within
   your lead time. A forecast, not radar.
+</p>
+
+<h3>A clear night ahead</h3>
+
+<p>
+  At noon, or the time you choose, when tonight's forecast shows most of the dark clear and no
+  rain: "Skies are looking great tonight!", with the clear hours, the longest clear stretch and
+  the moon. Tapping it opens the Weather page. Once a night per site, on by default, described
+  under <em>Weather</em>.
 </p>
 
 <h3>Sequence trouble</h3>
@@ -4101,6 +4265,10 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <li><b>A rig imaging without a log folder</b>: a one-time nudge per rig, so guiding and sequence
   events are not silently missing from your records. It goes to the tray and the app only, never
   to your phone.</li>
+  <li><b>A capture PC at a new address</b>: when a capture PC comes back at another network
+  address and the rig's address is changed to follow it, you are told which rig and the new
+  address, with the advice to give that PC a fixed address in your router. It stays on this PC,
+  since nothing is wrong.</li>
 </ul>
 </section>
 
@@ -4115,6 +4283,8 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <p>It reports:</p>
 
 <ul>
+  <li>When clouds spoiled subs, a first line saying when they came in and how many subs there
+  are to reject and move: "Clouds 23:14–00:20 and from 03:07: 57 subs to reject and move".</li>
   <li>How much integration the night added: the total, then each project's hours filter by
   filter, for up to four projects, the biggest first.</li>
   <li>The seeing over the whole night, when its stars allow an estimate, as a word and a number —
@@ -4153,7 +4323,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   where subs were landing, so time lost shows as a gap. Under the bars each rig has a row: its
   targets with their subs per filter, its typical guiding and star size, and up to five lines
   worth a look. The first is time lost in the dark and why, read from the capture program's log
-  around the gap: a meridian flip whose centring failed and the recovery after it, a sequence
+  around the gap: a meridian flip whose centering failed and the recovery after it, a sequence
   that ended and was started again, a change of target waiting for its start time, a lost
   guide star. Then come errors the log recorded, a park the mount did not confirm, guiding
   warnings, subs the capture program restarted, an autofocus that had to try again, and subs
@@ -4162,6 +4332,19 @@ they disappear on their own when the situation is fixed. They cover:</p>
   page. The report can be switched off beside the morning summary, where <b>Show last night's
   report</b> opens it at any time, as <b>Morning report</b> does beside a past night on the
   Imaging page.
+</p>
+
+<p>
+  When clouds came in, at any time of the night and even for an hour in the middle of a clear
+  one, the report opens with a card that says when ("Clouds came in at 03:11") and lists, target
+  by target, the subs they spoiled, marked amber on the night's bars too. A sub is counted
+  cloudy by its own measurements: its session flagged it for clouds, the glow around its stars
+  is strong, or the cloud likelihood is high on a rig and filter where that model has proved
+  right (<em>Finding cloud in your own subs</em>). Subs you graded good and a friend's subs are
+  left alone. <b>Look first</b> shows each sub's time and filter, and a click leaves one out;
+  each target can be unchecked, or opened in Review. <b>Reject and move</b> then grades the
+  checked ones bad for clouds and moves them to the rejected folder in one batch that Organize
+  can undo. Nothing is rejected until you press it.
 </p>
 
 <p>
@@ -4185,12 +4368,12 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <p>
   The database holds things that exist nowhere else: every sub's grade and the reason for it,
   your dark runs and their camera bodies, hardware, sites, horizons, notes and goals. Your image
-  files are safe on disk regardless — but the judgements are not.
+  files are safe on disk regardless — but the judgments are not.
 </p>
 
 <p>
   So: a folder (a NAS share works), a time, and how many copies to keep. Backups are off until
-  you tick <b>Back up the database daily</b> and name the folder. Once a day the database is
+  you check <b>Back up the database daily</b> and name the folder. Once a day the database is
   copied using SQLite's online backup, which is safe while the program is running, then
   verified, and older copies beyond your limit are removed. The same run copies the pictures
   you added as projects' finished images into a <code>finals</code> folder beside those copies,
@@ -4249,7 +4432,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   After an update, the first page load shows <b>What's new</b> — the features and fixes since the
-  version you had, not since the beginning. The full history is behind the <b>What's new</b>
+  version you had, not since the beginning. Every version's, from 1.0.0 on, is behind the <b>What's new</b>
   button under Support in Settings.
 </p>
 
@@ -4274,7 +4457,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <h3>What it writes down about itself</h3>
 
 <p>
-  Most problems are understood afterwards, from the log: <code>astrotracker.log</code> in the data
+  Most problems are understood afterward, from the log: <code>astrotracker.log</code> in the data
   folder. It records when each scan and each measuring run started and finished and what it did —
   how many files it looked at, added, updated and removed, how many subs it measured, and how long
   it all took.
@@ -4314,7 +4497,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <p>
   <b>Save problem report…</b> downloads it like any file from a web page. Email it to the
   developer with a line about what you were doing; AstroTracker never sends it anywhere by
-  itself. Before it is written, what is nobody else's business is taken out: your licence key,
+  itself. Before it is written, what is nobody else's business is taken out: your license key,
   the phone pairing code, your push topic, any user name and password in the all-sky camera's
   or push server's address, and any access code the log recorded. Your site's position is kept
   only to the whole degree, which still shows how dark the nights get there without pointing at
@@ -4333,7 +4516,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <h3>Seeing the pages</h3>
 
 <p>
-  Under Settings › General › Phone access, tick <b>Allow phones and other computers on this network</b>,
+  Under Settings › General › Phone access, check <b>Allow phones and other computers on this network</b>,
   press <b>Save</b> and restart AstroTracker; Windows then asks once whether to allow it
   on private networks, and you allow it. Then scan a QR code in Settings with your phone's
   camera: it opens the Imaging page and pairs the phone at the same time. Any device without the
@@ -4342,7 +4525,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   Add it to your home screen and it opens like an app. Away from home, connect to your home VPN
-  first; if you use Tailscale, tick <b>Also show a Tailscale code when Tailscale is running</b>
+  first; if you use Tailscale, check <b>Also show a Tailscale code when Tailscale is running</b>
   (off by default) for a second QR code with that address.
 </p>
 
@@ -4398,7 +4581,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   Push uses ntfy, a free open-source service. There is no account and no open port: the program
-  publishes to a private topic and your phone subscribes to it. Tick <b>Send push notifications
+  publishes to a private topic and your phone subscribes to it. Check <b>Send push notifications
   through ntfy</b> under Settings › Notifications › Push notifications; it uses the public ntfy.sh server unless
   you give your own under <b>Server</b>. Which alerts reach the phone is set out in <em>Every
   alert it can send</em>. <b>Wake me when a rig stops in the night</b> sends the alert for a rig
@@ -4441,9 +4624,20 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   <b>FWHM</b> — full width at half maximum — measures that blob's width at the level where it is
-  half as bright as its centre. <b>HFR</b>, half-flux radius, measures the radius containing half
+  half as bright as its center. <b>HFR</b>, half-flux radius, measures the radius containing half
   the star's total light. They measure the same thing differently; HFR is less sensitive to the
   exact shape of the star's profile, which is why focusing routines prefer it.
+</p>
+
+<p>
+  AstroTracker measures FWHM the way PixInsight and ASTAP report it: each star in a sample of the
+  frame gets a smooth bell-shaped profile (a Moffat profile, allowed to be oval) fitted to its
+  own pixels, and the sub's FWHM is the median of those fits. A fitted width is the width of the
+  star's core whatever its brightness, so it does not shift with the filter. Versions before
+  0.37.22 measured the spread of each star's light instead, which weighs the faint wings and
+  read about one and a half times as large. Subs measured that way are offered <b>Re-measure</b> on
+  the Organize page, or <b>Re-measure all</b> for one project on its Review page, so old and new
+  nights compare like with like.
 </p>
 
 <p>
@@ -4453,10 +4647,10 @@ they disappear on their own when the situation is fixed. They cover:</p>
 </p>
 
 <p>
-  A one-shot-colour camera needs one more step. Its sensor is a mosaic of red, green and blue
+  A one-shot-color camera needs one more step. Its sensor is a mosaic of red, green and blue
   pixels, and under a lit sky the three sit at different levels: a fine checkerboard that makes
   every star look wider than it is, and wider still as the sky brightens. For a rig marked as
-  colour under Settings › Equipment › Rigs, each colour's sky is taken out before a star is measured, so its star
+  color under Settings › Equipment › Rigs, each color's sky is taken out before a star is measured, so its star
   sizes mean the same as a mono camera's.
 </p>
 
@@ -4493,7 +4687,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   The sky is never black. <b>Background</b> is how bright it was in a given sub — rising with
-  moonlight, with cloud lit from below by a town, with dawn, or with a neighbour's floodlight.
+  moonlight, with cloud lit from below by a town, with dawn, or with a neighbor's floodlight.
   <b>Noise</b> is the random fizz on top of it.
 </p>
 
@@ -4545,7 +4739,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   So AstroTracker compares each sub against the median of its own session — same target, same
-  filter, same night — and flags what stands out from its neighbours. This makes the flags
+  filter, same night — and flags what stands out from its neighbors. This makes the flags
   meaningful on any equipment, at any site, without calibration or configuration. It also has a
   consequence worth knowing: a night that was uniformly poor produces few flags, because nothing
   in it is anomalous. The flags find the <em>changes</em>. They need five subs of a filter in
@@ -4627,7 +4821,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   and takes its clear-sky shape from the low end of what it showed in subs that kept at least 80%
   of their night's typical star count, twice: over that night, and over every night of the
   project in that filter. Where a star was seen over a wide enough span of altitude, its
-  clear-sky halo is allowed to grow towards the horizon, because clear air scatters light too
+  clear-sky halo is allowed to grow toward the horizon, because clear air scatters light too
   and low down the light crosses more of it. A sub's glow is its stars' outer light over what
   clear sky predicts, added up so the brightest star carries it and three faint ones cannot
   outvote it, and Review shows the largest answer: either ring, against either comparison.
@@ -4669,11 +4863,11 @@ they disappear on their own when the situation is fixed. They cover:</p>
 </p>
 
 <p>
-  With one filter's subs back to back, a clear sky reads a few hundredths of a per cent, and cloud
+  With one filter's subs back to back, a clear sky reads a few hundredths of a percent, and cloud
   drifting through from about a tenth up. But no level counts as bad: a filter wheel cycling four
   filters can leave thirteen minutes between subs of one filter, the sky drifts in that time, and
   one project's good subs can read as high as another's cloudy ones. So it is for sorting, and it
-  feeds the cloud likelihood. The neighbours are the comparison, not the night's typical map,
+  feeds the cloud likelihood. The neighbors are the comparison, not the night's typical map,
   because on a mostly cloudy night the typical map is cloudy and the clean subs would become the
   odd ones out.
 </p>
@@ -4691,7 +4885,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <table>
   <tr><th>Input</th><th>What it asks</th></tr>
   <tr><td class="term">Against expectation</td><td>Star count, star size, background, noise and gradient, against what the night, and the project's subs of that filter and sub length, say they should have been for where the target, moon and sun stood.</td></tr>
-  <tr><td class="term">Against neighbours</td><td>How star count, background, noise and gradient changed from the sub before and after, and how restless they were over the five around it, each on its own filter's scale so a cycling filter wheel is not read as change.</td></tr>
+  <tr><td class="term">Against neighbors</td><td>How star count, background, noise and gradient changed from the sub before and after, and how restless they were over the five around it, each on its own filter's scale so a cycling filter wheel is not read as change.</td></tr>
   <tr><td class="term">Glow and sky change</td><td>Both, as above.</td></tr>
 </table>
 
@@ -4777,7 +4971,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <span class="label">Stated honestly</span>
   <ul style="margin-bottom:0">
     <li>The subs beside a cloudy one, and a night's first sub, can score higher than they
-    deserve: the model reads change from the neighbours.</li>
+    deserve: the model reads change from the neighbors.</li>
     <li>A project's first night has no history, so haze that lasted all night can pass.</li>
     <li>Dew or frost on the camera's window is not told apart from cloud, and neither is a lit
     building or tree in the way; the <b>below horizon</b> mark in Review, from the horizon you draw
@@ -4861,7 +5055,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <p>
   The useful property is what this leaves out. The size and speed of the telescope, how dark your
   sky is, the moon, haze, the filter and the sub length all shape those two numbers, so they are
-  all inside the measurement and none of them has to be modelled. You enter no camera or
+  all inside the measurement and none of them has to be modeled. You enter no camera or
   telescope details, and a brighter sky counts the way it shows in the picture: as more noise.
 </p>
 
@@ -4900,7 +5094,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 </p>
 
 <p>
-  It deliberately does not use a catalogue's size for the target. Catalogues often list only a
+  It deliberately does not use a catalog's size for the target. Catalogs often list only a
   nebula's bright core, and a box on the core reads every filter as clean when the picture around
   it is not.
 </p>
@@ -4971,7 +5165,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <p>
   Filters differ not only in their noise but in the faint signal itself. Dust that shows three
-  times fainter in green than in luminance (which passes every colour at once) needs nine times
+  times fainter in green than in luminance (which passes every color at once) needs nine times
   the hours in green for the same result: the square-root law again. The program compares how
   bright the faint parts are per second of exposure in each filter, and when one is at least one
   and a half times fainter than the brightest, the note says how many times fainter and how many
@@ -5068,8 +5262,8 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <h3>Each filter feels a different share</h3>
 
 <p>
-  Moonlight is reflected sunlight — a continuous spread of all colours. A filter only admits the
-  colours in its window, so how much moonlight it lets in depends on how wide that window is and
+  Moonlight is reflected sunlight — a continuous spread of all colors. A filter only admits the
+  colors in its window, so how much moonlight it lets in depends on how wide that window is and
   where it sits.
 </p>
 
@@ -5087,7 +5281,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   Those are the starting values. They are then <b>refitted from your own subs</b>: every measured
   sub carries its background noise rate and the moon conditions at the time it was taken, so the
   program can work out the share each of <em>your</em> filters actually feels at <em>your</em>
-  site. Filters differ between manufacturers and light pollution differs between gardens, and
+  site. Filters differ between manufacturers and light pollution differs between backyards, and
   after enough subs under enough moons the numbers are yours rather than a textbook's.
 </p>
 
@@ -5124,7 +5318,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <div class="note">
   <span class="label">Why it works this way</span>
   <p>Luminance is held to a higher bar because moonlight leaves a gradient across it that costs
-  more to clean up afterwards than the hours it saves. It is either a good night for luminance
+  more to clean up afterward than the hours it saves. It is either a good night for luminance
   or a night to wait for a darker one.</p>
 </div>
 
@@ -5240,8 +5434,9 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <tr><th>What</th><th>Where</th><th>Carries</th><th>Optional?</th></tr>
   <tr>
     <td class="term">Weather forecast</td>
-    <td>Open-Meteo</td>
-    <td>Your coordinates. No account, no key.</td>
+    <td>AstroTracker's forecast server, which asks Open-Meteo</td>
+    <td>Your site's coordinates, rounded to about a kilometer. No account, no key. The
+    server keeps no record of who asked.</td>
     <td>Works without it; the page says it is offline.</td>
   </tr>
   <tr>
@@ -5251,30 +5446,23 @@ they disappear on their own when the situation is fixed. They cover:</p>
     <td>Off until you enter your own key.</td>
   </tr>
   <tr>
-    <td class="term">Sky map pictures</td>
-    <td>CDS hips2fits</td>
-    <td>The coordinates of the sky around a sub you open as a sky map. Cached on disk
-    afterwards.</td>
-    <td>Only when you open a sub's sky map.</td>
-  </tr>
-  <tr>
-    <td class="term">Target catalogues</td>
+    <td class="term">Target catalogs</td>
     <td>GitHub (OpenNGC) and CDS VizieR, or VizieR's Harvard mirror</td>
-    <td>Nothing but a request for the published catalogue files, which names the version you run.</td>
-    <td>Only when you press Download catalogues.</td>
+    <td>Nothing but a request for the published catalog files, which names the version you run.</td>
+    <td>Only when you press Download catalogs.</td>
   </tr>
   <tr>
     <td class="term">Target name lookup</td>
     <td>CDS Sesame</td>
-    <td>The name you typed, when the downloaded catalogues do not know it.</td>
-    <td>Only for a name the catalogues do not have.</td>
+    <td>The name you typed, when the downloaded catalogs do not know it.</td>
+    <td>Only for a name the catalogs do not have.</td>
   </tr>
   <tr>
     <td class="term">Update check</td>
     <td>GitHub</td>
     <td>A request for the latest release number, which names the version you run, and, when
     you choose to install one, the installer and its checksum.</td>
-    <td>Can be switched off. Installing waits for you unless you tick Install updates
+    <td>Can be switched off. Installing waits for you unless you check Install updates
     automatically.</td>
   </tr>
   <tr>
@@ -5282,6 +5470,13 @@ they disappear on their own when the situation is fixed. They cover:</p>
     <td>ntfy</td>
     <td>Short text messages, to a private topic. No images.</td>
     <td>Off until you enable it.</td>
+  </tr>
+  <tr>
+    <td class="term">Notifications to the AstroTracker iPhone app</td>
+    <td>AstroTracker's push relay, which hands them to Apple</td>
+    <td>The same short messages, with tonight's reading for the app's widgets, sealed on your
+    PC so that only your phone can read them. No images.</td>
+    <td>Only for an iPhone paired through the app.</td>
   </tr>
 </table>
 
@@ -5297,7 +5492,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
   is usually your own NAS.</p>
 
 <p>
-  <b>The licence check is not on that list, because it does not leave your computer either.</b>
+  <b>The license check is not on that list, because it does not leave your computer either.</b>
   A key is verified offline against a public key built into the program. The trial's
   bookkeeping stays on your machine too: the date you first ran AstroTracker, in the database
   and again in the Windows registry at <code>HKCU\Software\AstroTracker</code> so that
@@ -5319,7 +5514,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <div class="plain">
   <span class="label">What is taken out first</span>
-  <p>Your licence key, the phone pairing code, your push topic, any user name and password in a
+  <p>Your license key, the phone pairing code, your push topic, any user name and password in a
   camera's or server's address, and any access code in the log. Your site's position stays only
   to the whole degree. Your site's name and your folder names do stay, because they are what
   make a report readable; open the zip and look before you send it.</p>
@@ -5333,7 +5528,8 @@ they disappear on their own when the situation is fixed. They cover:</p>
   than a folder, AstroTracker fetches the camera's newest picture from that address. A rig
   with a <b>Capture program API</b> address under Settings › Equipment › Rigs is asked every five seconds what its camera,
   filter wheel, focuser and mount are doing, and is sent a command only when that rig's
-  <b>Allow control</b> is on and you send one yourself (see <em>Imaging — the live view</em>).
+  <b>Allow control</b> is on, and then only one you send or a start you have armed (see
+  <em>Imaging — the live view</em>).
   And with phone access switched on, your phone talks straight to this PC over your own
   Wi-Fi, or through Tailscale if you use it (see <em>Your phone</em>).
 </p>
@@ -5350,7 +5546,9 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <li>It never modifies a FITS file. Not one byte, not ever.</li>
   <li>It never writes image data into your library: no cleaned copies, no new image files,
   only the moves you confirm.</li>
-  <li>It never deletes anything — not even duplicates it has identified for you.</li>
+  <li>It never deletes an image file on its own — not even duplicates it has identified for you.
+  An original is removed only as part of a move you confirmed to another drive, once its copy
+  has been read back and compared with it; when archiving it is set aside instead.</li>
   <li>It never moves a file without showing you first, and every move is logged and undoable.</li>
   <li>It does not lose your work when you move files yourself: a sub moved in Explorer keeps
   its grade, reject reasons and measurements if it turns up in your library again within 120
@@ -5378,18 +5576,27 @@ they disappear on their own when the situation is fixed. They cover:</p>
 </p>
 
 <p>
-  Nor does it clean subs: it never removes a satellite or aeroplane trail or saves a corrected
+  Nor does it clean subs: it never removes a satellite or airplane trail or saves a corrected
   copy of anything. Your stacking software's pixel rejection takes out most trails.
 </p>
 
 <h3>It does not run your telescope</h3>
 
 <p>
-  It does not plan sequences, slew, focus or guide. SGP and PHD2 do that. AstroTracker reads what
-  they did. The optional rig actions are deliberate one-off commands — park, abort, set the
-  cooler — for when something has gone wrong and you are not in the same building. It is not an
-  observatory control system, and it cannot even stop a sequence, because the interface it talks
-  to has no such command.
+  It does not plan sequences, slew, focus or guide by itself. SGP, N.I.N.A. and PHD2 do that, and
+  AstroTracker reads what they did. Where you allow it for a rig, it passes that rig's capture
+  program the commands you choose, such as start the sequence, park, set the cooler or move the
+  filter wheel, and the starts you have armed for dark or for a clear sky, which can go out when
+  you are not there. It is not an observatory control system, and it can only ask for what the
+  capture program offers: SGP, for one, has no command to stop a sequence.
+</p>
+
+<h3>It is not a safety system</h3>
+
+<p>
+  It watches and it tells you, but it can miss things, be late or be wrong, and a notification
+  may not arrive. It does not replace a rain sensor, a safety monitor, a roof controller or your
+  own care. Protect your equipment by other means.
 </p>
 
 <h3>It is Windows-only, on a PC that can open the files</h3>
@@ -5403,10 +5610,11 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <h3>It is one person's software</h3>
 
 <p>
-  Written for one library and then generalised. It has been tested hard against a real
+  Written for one library and then generalized. It has been tested hard against a real
   141,000-frame collection, four telescopes and a network archive — which is more than many
-  hobby tools get — but it is not a company product with a support desk. There is a problem-report
-  button that reaches the developer directly.
+  hobby tools get — but it is not a company product with a support desk. A problem report saved
+  from Settings goes to the developer when you email it, and questions are answered by email as
+  well as they can be.
 </p>
 
 <h3>It does not grade your subs for you</h3>
@@ -5436,11 +5644,11 @@ they disappear on their own when the situation is fixed. They cover:</p>
 <ul>
   <li><b>Judge subs the way you would.</b> Only cloud has a model behind it. Trailing, soft and
   oval stars are flagged against the rest of their night, but nothing grades them for you.
-  Nothing looks for aeroplane or satellite trails at all: you mark those yourself with the
+  Nothing looks for airplane or satellite trails at all: you mark those yourself with the
   <b>airplane / satellite</b> reason. And it cannot tell dew or frost on the camera's sensor
   window from cloud; dew leaves a blotch that stays put in the frame and grows through the
   night, and nothing measures that yet.</li>
-  <li><b>Analyse guiding in depth.</b> It reads the guide logs for events and RMS, but the
+  <li><b>Analyze guiding in depth.</b> It reads the guide logs for events and RMS, but the
   deeper analysis a dedicated log viewer offers — periodic error, backlash, polar alignment
   drift, whether a mount is behaving differently than it did a year ago — is designed and waiting
   on data from more than one kind of mount.</li>
@@ -5469,13 +5677,13 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <tr><td class="term">Aureole</td><td>The halo of light that thin cloud scatters around a star, spreading well beyond the star itself. It is the bloom that is hard to process out of a stack, and what star glow measures.</td></tr>
   <tr><td class="term">Auto-grade</td><td>A test feature, off until you switch it on under Settings › Calibration and quality › Sub quality, that rejects as clouds your ungraded subs whose cloud likelihood or star glow reaches the level you pick. Its grades are marked "auto" and one click takes them all back.</td></tr>
   <tr><td class="term">Bias frame</td><td>A zero-length exposure with the lens capped, measuring the camera's fixed electrical offset.</td></tr>
-  <tr><td class="term">Binning</td><td>Combining neighbouring pixels into one, trading resolution for sensitivity. Part of a rig's fingerprint.</td></tr>
-  <tr><td class="term">Bortle class</td><td>A 1–9 scale of sky darkness. 1 is a remote desert, 9 a city centre.</td></tr>
+  <tr><td class="term">Binning</td><td>Combining neighboring pixels into one, trading resolution for sensitivity. Part of a rig's fingerprint.</td></tr>
+  <tr><td class="term">Bortle class</td><td>A 1–9 scale of sky darkness. 1 is a remote desert, 9 a city center.</td></tr>
   <tr><td class="term">Calibrated sub</td><td>A sub with its dark subtracted and divided by its flat, which takes out the sensor's heat glow, dust shadows and dark corners and leaves the sky and the target. <b>How much more?</b> measures calibrated subs.</td></tr>
   <tr><td class="term">Calibration frames</td><td>Darks, bias and flats — the frames that measure the equipment's defects so they can be removed.</td></tr>
-  <tr><td class="term">Cloud likelihood</td><td>A trained model's estimate that a sub is cloudy, shown in per cent on Review as <b>Cloud likely</b>. A suggestion: it sorts and marks subs, and never rejects or moves one by itself.</td></tr>
+  <tr><td class="term">Cloud likelihood</td><td>A trained model's estimate that a sub is cloudy, shown in percent on Review as <b>Cloud likely</b>. A suggestion: it sorts and marks subs, and never rejects or moves one by itself.</td></tr>
   <tr><td class="term">Dark frame</td><td>A capped exposure of the same length and temperature as the lights, measuring sensor heat glow and hot pixels.</td></tr>
-  <tr><td class="term">Dark run</td><td>One batch of darks shot on one night, by one camera body. The unit AstroTracker organises darks into.</td></tr>
+  <tr><td class="term">Dark run</td><td>One batch of darks shot on one night, by one camera body. The unit AstroTracker organizes darks into.</td></tr>
   <tr><td class="term">Eccentricity</td><td>How oval a star is. 0 is a circle. High values mean tracking error or optical tilt.</td></tr>
   <tr><td class="term">Effective hours</td><td>Clock hours multiplied by the share of their worth a filter keeps under tonight's moon (its yield): under a bright moon an hour of narrowband keeps most of its worth, an hour of luminance little of it. Shown on the Planning page's <b>Best use of tonight</b> line.</td></tr>
   <tr><td class="term">Exposure group</td><td>A filter's subs taken at one exposure length, gain and offset. <b>How much more?</b> measures each group and combines them the way stacking software would.</td></tr>
@@ -5496,15 +5704,15 @@ they disappear on their own when the situation is fixed. They cover:</p>
   <tr><td class="term">Narrowband</td><td>Filters admitting only one emission line — Ha, OIII, SII — blocking almost all moonlight and streetlight.</td></tr>
   <tr><td class="term">Observing night</td><td>A night dated by its evening, so 1 a.m. on the 14th belongs to the night of the 13th.</td></tr>
   <tr><td class="term">PHD2</td><td>The standard free guiding program. Its log is one of AstroTracker's two main log sources.</td></tr>
-  <tr><td class="term">Plate solve</td><td>Identifying exactly where an image points by matching its star pattern against a catalogue.</td></tr>
+  <tr><td class="term">Plate solve</td><td>Identifying exactly where an image points by matching its star pattern against a catalog.</td></tr>
   <tr><td class="term">Project</td><td>One target on one rig. The unit of work AstroTracker tracks.</td></tr>
   <tr><td class="term">Read noise</td><td>The camera's own electronic noise, added once each time a sub is read out, whatever its length. For the same total time, fewer and longer subs carry less of it.</td></tr>
   <tr><td class="term">Rig</td><td>One combination of mount, telescope and camera.</td></tr>
   <tr><td class="term">RMS</td><td>The measure of guiding error, in arc-seconds. Under about 1″ is good.</td></tr>
   <tr><td class="term">Seeing</td><td>Atmospheric blurring — the twinkle. Weather, not equipment.</td></tr>
   <tr><td class="term">SGP</td><td>Sequence Generator Pro, which runs the night. Its log is AstroTracker's other main source.</td></tr>
-  <tr><td class="term">Sky change</td><td>How much a sub's background moved against the subs either side of it in the same filter, in per cent of the sky, with smooth gradients such as the moon's taken out. Cloud drifting through is lumpy and raises it.</td></tr>
-  <tr><td class="term">Sky-limited</td><td>A sub whose noise comes almost entirely from the sky's own light rather than from read noise. Longer subs gain nothing then; <b>How much more?</b> says when a filter's subs have got there.</td></tr>
+  <tr><td class="term">Sky change</td><td>How much a sub's background moved against the subs either side of it in the same filter, in percent of the sky, with smooth gradients such as the moon's taken out. Cloud drifting through is lumpy and raises it.</td></tr>
+  <tr><td class="term">Sky-limited</td><td>A sub whose noise comes almost entirely from the sky's own light rather than from read noise. Longer subs gain nothing then; <b>How much more?</b> says when a filter's subs have gotten there.</td></tr>
   <tr><td class="term">SNR</td><td>Signal-to-noise ratio: how far the signal stands above the noise. It grows with the square root of exposure time, so four times the hours doubles it. <b>How much more?</b> reads it in a target's faint structure.</td></tr>
   <tr><td class="term">Stacking</td><td>Combining many subs into one image so that noise cancels and signal accumulates.</td></tr>
   <tr><td class="term">Star glow</td><td>How much light thin cloud has spread around a sub's brightest stars (the aureole), as a multiple of the clearest this target has looked in that filter; 1.0 is clear.</td></tr>
@@ -5515,7 +5723,7 @@ they disappear on their own when the situation is fixed. They cover:</p>
 
 <div style="margin-top:26pt; padding-top:10pt; border-top:1px solid #c9cfd9; font-family:'Segoe UI',sans-serif; font-size:9.5pt; color:#6a7385;">
   <p style="text-align:left">
-    This document describes AstroTracker 0.37.9. Features are added regularly; the version
+    This document describes AstroTracker 1.0.0. Features are added regularly; the version
     history inside the program, behind the <b>What's new</b> button under Settings › This PC › Support, is always current.
   </p>
 </div>

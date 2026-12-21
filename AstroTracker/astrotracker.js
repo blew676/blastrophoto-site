@@ -32,6 +32,29 @@
     if (wanted) play();
     else video.pause();
   });
+  // With sound it starts from the beginning and plays once; then it is the quiet loop again.
+  var sound = document.querySelector("[data-video-sound]");
+  if (sound) {
+    var word = sound.querySelector("[data-sound-word]");
+    var quiet = function (on) {
+      video.muted = on;
+      video.loop = on;
+      sound.classList.toggle("is-on", !on);
+      word.textContent = on ? "Play with sound" : "Sound off";
+    };
+    sound.addEventListener("click", function () {
+      if (video.muted) {
+        quiet(false);
+        video.currentTime = 0;
+        wanted = true;
+        play();
+      } else quiet(true);
+    });
+    video.addEventListener("ended", function () {
+      wanted = false;
+      quiet(true);
+    });
+  }
   chapters.forEach(function (c, i) {
     c.addEventListener("click", function () {
       video.currentTime = starts[i];
