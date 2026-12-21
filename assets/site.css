@@ -106,6 +106,16 @@ p { margin: 0; }
   text-transform: uppercase;
 }
 .brand-logo img { height: 40px; width: auto; }
+/* (0.8.5) the site's pages elsewhere ([social]): icons beside the name, the menu kept right */
+.social { display: flex; align-items: center; margin: 0 auto 0 -12px; }
+.social a {
+  width: 40px; height: 44px; display: inline-flex; align-items: center; justify-content: center;
+  color: var(--muted);
+}
+.social a:hover { color: var(--text); }
+.social svg, .menu-social svg { fill: currentColor; }
+/* two or more do not fit beside the name on a phone: there they are a row in the menu */
+.menu-social { display: none; }
 .nav { display: flex; gap: 4px; }
 .nav a, .menu summary, .menu nav a {
   font-family: var(--mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase;
@@ -612,6 +622,8 @@ body.no-scroll { overflow: hidden; }
   .top { padding: 0 12px 0 var(--pad); }
   .brand { font-size: 18px; letter-spacing: 0.18em; }
   .brand-logo img { height: 32px; }
+  .social { margin-left: -16px; }
+  .social a { width: 34px; }
   .dialog-body { padding: 24px 20px; }
   .hero { height: auto; min-height: 0; padding-top: var(--header); }
   .slide { position: static; }
@@ -643,6 +655,16 @@ body.no-scroll { overflow: hidden; }
   .p-meta span + span::before { content: none; }
   .big { font-size: 52px; }
   .foot { margin-top: 96px; }
+}
+@media (max-width: 480px) {
+  .social-many { display: none; }
+  .menu-social {
+    display: flex; gap: 2px; margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line);
+  }
+  .menu nav .menu-social a {
+    width: 44px; height: 44px; padding: 0; display: inline-flex; align-items: center;
+    justify-content: center;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .card-img img { transition: none; }
