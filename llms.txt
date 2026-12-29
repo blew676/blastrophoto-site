@@ -8,7 +8,7 @@ Every picture is shown with the record AstroTracker keeps of how it was made: in
 
 ## Pages
 
-- [Gallery](https://blastrophoto.com/gallery/): 157 finished pictures, 5,264 hours of integration.
+- [Gallery](https://blastrophoto.com/gallery/): 158 finished pictures, 5,292 hours of integration.
 - [Telescopes](https://blastrophoto.com/telescopes/): the telescopes behind the pictures.
 - [About](https://blastrophoto.com/about/): the person behind the pictures.
 - [AstroTracker](https://blastrophoto.com/AstroTracker/): AstroTracker keeps a complete record of every astrophotography project: integration by filter and night, sub quality, calibration, and what to shoot next.
@@ -41,6 +41,7 @@ The other purpose of this website is to promote a new tool I've developed called
 
 The pictures are not offered for training AI models (see robots.txt).
 
+- [Christmas Tree Cluster](https://blastrophoto.com/christmas-tree-cluster-ed127-reduced/): Christmas Tree Cluster: 27h 43m of LRGB + Hα, OIII through the ED127 Reduced, 7 nights.
 - [omi Per Cloud](https://blastrophoto.com/omi-per-cloud/): omi Per Cloud: 54h 18m of LRGB + Hα through the Pleiades 68 + ASI2600MM, 12 nights.
 - [LDN 1089](https://blastrophoto.com/ldn-1089/): LDN 1089: 27h 14m of Hα + No filter through the C11 HyperStar + ASI2600MC, 8 nights.
 - [vdB 154](https://blastrophoto.com/vdb-154/): vdB 154: 41h 50m of LRGB + Hα through the ED127 Reduced, 9 nights.
